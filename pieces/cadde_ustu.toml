@@ -4,7 +4,7 @@ title = "Cadde Üstü"
 by = "Gitar Öğretmeni"
 genre = "rock"
 level = 2
-bpm = 112
+bpm = 100
 beats = 4
 form = "A:soft A:groove B:groove A:full B:full Z:end"
 [tune.parts.A]

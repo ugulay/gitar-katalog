@@ -4,7 +4,7 @@ title = "Devrik Kasa"
 by = "Gitar Öğretmeni"
 genre = "rock"
 level = 3
-bpm = 116
+bpm = 96
 beats = 4
 form = "A:soft A:groove B:groove A:full B:full Z:end"
 [tune.parts.A]
