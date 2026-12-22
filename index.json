@@ -1,6 +1,7 @@
 {"pieces": [
 {"form": 1, "id": "a_trip_to_dunkirk", "title": "A Trip to Dunkirk", "composer": "", "by": "", "genre": "folk", "level": 2, "bpm": 92, "seconds": 130.4, "chords": false, "sha256": "3ed9d27da07c2614ede3ece118cf4892bec3a1b8f0537349aa739ca41d73ec72"},
 {"form": 1, "id": "a_western_isle_air", "title": "A Western Isle Air", "composer": "", "by": "", "genre": "folk", "level": 3, "bpm": 84, "seconds": 74.3, "chords": false, "sha256": "bdbaeffc1658b46b0bf857dea6303f10d1d3b7b02a9b44c7b2e1e43cb5129e80"},
+{"form": 1, "id": "acik_pencere", "title": "Açık Pencere", "composer": "", "by": "Gitar Öğretmeni", "genre": "pop", "level": 2, "bpm": 96, "seconds": 55.0, "chords": true, "sha256": "7aa58f6f754340f7bdb93167f74dc667092caf22b252c15fba2f135a2f65ace9"},
 {"form": 1, "id": "after_the_hare_reel", "title": "After the Hare Reel", "composer": "", "by": "", "genre": "folk", "level": 3, "bpm": 88, "seconds": 92.7, "chords": false, "sha256": "c0ce911dc96520d28329e66a1c7f5f66bb23ffead96703b76b612719eb13d8de"},
 {"form": 1, "id": "agir_adim", "title": "Ağır Adım", "composer": "", "by": "Gitar Öğretmeni", "genre": "metal", "level": 1, "bpm": 80, "seconds": 54.0, "chords": false, "sha256": "5781c16ee9c708d333bc6ebdac3752209df76345dcce373e376e6b1bab3b07b8"},
 {"form": 1, "id": "aileen_aroon", "title": "Aileen Aroon", "composer": "", "by": "", "genre": "folk", "level": 2, "bpm": 92, "seconds": 45.0, "chords": false, "sha256": "f8f7172c7d6ffe11fa3e46685926befc9ae44fe3f685b4a60f9c08a9b0e90127"},
