@@ -1,0 +1,33 @@
+[[tune]]
+id = "snow_flake_hornpipe"
+title = "Snow-Flake Hornpipe"
+genre = "folk"
+level = 3
+bpm = 80
+beats = 4
+source = "Ryan's Mammoth Collection (1883)"
+form = "A:soft B:soft C:soft B:groove D:groove E:groove F:groove E:full G:full Z:end"
+[tune.parts.A]
+band = "G | G | Am | Am"
+play = "-*3 D3 | G3 G3*.5 F#3*.5 G3*.5 B3*.5 D4*.5 B3*.5 | A3*.5 G3*.5 A3*.5 C4*.5 A3*.5 B3*.5 C4*.5 B3*.5 | A3*.5 B3*.5 C4*.5 D4*.5 E4*.5 F#4*.5 G4*.5 E4*.5"
+[tune.parts.B]
+band = "G | G | D | C"
+play = "D4*.5 G4*.5 F#4*.5 E4*.5 D4*.5 C4*.5 B3*.5 A3*.5 | G3 G3*.5 F#3*.5 G3*.5 B3*.5 D4*.5 B3*.5 | A3*.5 G3*.5 A3*.5 B3*.5 C4*.5 D4*.5 E4*.5 F#4*.5 | G4*.5 F#4*.5 G4*.5 D4*.5 E4*.5 C4*.5 A3*.5 F#3*.5"
+[tune.parts.C]
+band = "G | G | Am | Am"
+play = "G3 G4 G3 D3 | G3 G3*.5 F#3*.5 G3*.5 B3*.5 D4*.5 B3*.5 | A3*.5 G3*.5 A3*.5 C4*.5 A3*.5 B3*.5 C4*.5 B3*.5 | A3*.5 B3*.5 C4*.5 D4*.5 E4*.5 F#4*.5 G4*.5 E4*.5"
+[tune.parts.D]
+band = "G | G | C | D"
+play = "G3 G4 G3 B3*.5 C4*.5 | D4*.5 E4*.5 D4*.5 B3*.5 B3*.5 D4*.5 G4*.5 F#4*.5 | E4*.5 D4*.5 C4*.5 B3*.5 C4*.5 D4*.5 E4*.5 F#4*.5 | A4*.5 F#4*.5 E4*.5 D4*.5 C4*.5 B3*.5 A3*.5 G3*.5"
+[tune.parts.E]
+band = "D | G | C | C"
+play = "F#3*.5 D4*.5 A3*.5 F#3*.5 D3*.5 B3*.5 C4*.5 C#4*.5 | D4*.5 E4*.5 D4*.5 C4*.5 B3*.5 D4*.5 G4*.5 F#4*.5 | E4*.5 D4*.5 C4*.5 B3*.5 C4*.5 D4*.5 E4*.5 F#4*.5 | G4*.5 F#4*.5 G4*.5 D4*.5 E4*.5 C4*.5 A3*.5 F#3*.5"
+[tune.parts.F]
+band = "G | G | C | D"
+play = "G3 B3 G3 B3*.5 C4*.5 | D4*.5 E4*.5 D4*.5 B3*.5 B3*.5 D4*.5 G4*.5 F#4*.5 | E4*.5 D4*.5 C4*.5 B3*.5 C4*.5 D4*.5 E4*.5 F#4*.5 | A4*.5 F#4*.5 E4*.5 D4*.5 C4*.5 B3*.5 A3*.5 G3*.5"
+[tune.parts.G]
+band = "G"
+play = "G3 B3 G3 -"
+[tune.parts.Z]
+band = "G"
+play = "-*4"

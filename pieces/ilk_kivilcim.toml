@@ -1,0 +1,18 @@
+[[tune]]
+id = "ilk_kivilcim"
+title = "İlk Kıvılcım"
+by = "Gitar Öğretmeni"
+genre = "rock"
+level = 1
+bpm = 96
+beats = 4
+form = "A:soft A:groove B:groove A:full Z:end"
+[tune.parts.A]
+band = "Em | G | A | Em"
+play = "E2*2 E2*2 | G2*2 G2*2 | A2*2 A2*2 | E2*4"
+[tune.parts.B]
+band = "Em | G | A | Em"
+play = "E2 E2 G2 E2 | G2 G2 A2 G2 | A2 A2 B2 A2 | G2 E2 E2*2"
+[tune.parts.Z]
+band = "Em"
+play = "-*4"

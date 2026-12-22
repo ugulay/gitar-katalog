@@ -1,0 +1,26 @@
+# From the 6th string to the 1st; x is not played.
+[chords]
+C = "x 3 2 0 1 0"
+
+[[tune]]
+id = "canon"
+title = "Kanon"
+genre = "classical"
+composer = "Pachelbel"
+level = 2
+bpm = 72
+beats = 4
+form = "A:soft B:soft A:groove B:full Z:end"
+[tune.parts.A]
+band = "C G | Am Em | F C | F G"
+play = "E4*2 D4*2 | C4*2 B3*2 | A3*2 G3*2 | A3*2 B3*2"
+[tune.parts.B]
+band = "C G | Am Em | F C | F G"
+play = """
+C3*.5 E3*.5 G3*.5 C4*.5 G2*.5 B2*.5 D3*.5 G3*.5
+| A2*.5 C3*.5 E3*.5 A3*.5 E2*.5 B2*.5 E3*.5 G3*.5
+| F2*.5 A2*.5 C3*.5 F3*.5 C3*.5 E3*.5 G3*.5 C4*.5
+| F2*.5 A2*.5 C3*.5 F3*.5 G2*.5 B2*.5 D3*.5 G3*.5"""
+[tune.parts.Z]
+band = "C"
+play = "C*4"

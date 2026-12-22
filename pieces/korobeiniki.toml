@@ -1,0 +1,20 @@
+[[tune]]
+id = "korobeiniki"
+title = "Korobeiniki"
+genre = "folk"
+level = 1
+bpm = 96
+beats = 4
+form = "A:soft B:groove C:groove B:groove Z:end"
+[tune.parts.A]
+band = "Am | G | Am | Am"
+play = "E4*2 B3 C4 | D4*2 C4 B3 | A3*2 A3 C4 | E4*2 D4 C4"
+[tune.parts.B]
+band = "G | G | Am | Am"
+play = "B3*2 B3 C4 | D4*2 E4*2 | C4*2 A3*2 | A3*4"
+[tune.parts.C]
+band = "Dm | Dm | Am | Am"
+play = "- D4*2 F4 | A4*2 G4 F4 | E4*2 - C4 | E4*2 D4 C4"
+[tune.parts.Z]
+band = "Am"
+play = "-*4"

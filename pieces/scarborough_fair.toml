@@ -1,0 +1,19 @@
+[[tune]]
+id = "scarborough_fair"
+title = "Scarborough Fair"
+genre = "folk"
+composer = ""
+level = 2
+bpm = 108
+beats = 3
+form = "A:soft A:groove Z:end"
+[tune.parts.A]
+band = """
+Em | Em | D | Em | Em | Em | A | Em | Em | Em | G | G | D | Em | D | D | Em | Em"""
+play = """
+E3*2 E3 | B3*2 B3 | F#3*1.5 G3*.5 F#3 | E3*3 | - B3 D4 | E4*2 D4 | B3 C#4 A3 | B3*3
+| -*2 E4 | E4*2 E4 | D4*2 B3 | B3 A3 G3 | F#3 D3*2 | E3*2 B3 | A3*2 G3 | F#3 E3 D3 | E3*3
+| -*3"""
+[tune.parts.Z]
+band = "Em"
+play = "-*3"

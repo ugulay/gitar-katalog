@@ -1,0 +1,21 @@
+[[tune]]
+id = "smash_the_windows_reel"
+title = "Smash the Windows Reel"
+genre = "folk"
+level = 3
+bpm = 88
+beats = 4
+source = "Ryan's Mammoth Collection (1883)"
+form = "A:soft A:groove B:groove C:full Z:end"
+[tune.parts.A]
+band = "C | G | C | F"
+play = "C3 C3*.5 E3*.5 G3*.5 E3*.5 C3*.5 E3*.5 | D3 D3*.5 E3*.5 D3*.5 C3*.5 A2*.5 G2*.5 | C3 C3*.5 E3*.5 G3*.5 E3*.5 C3*.5 E3*.5 | F3*.5 E3*.5 D3*.5 C3*.5 A2 G2"
+[tune.parts.B]
+band = "C | G | C | F"
+play = "C4 C4*.5 D4*.5 C4*.5 A3*.5 G3*.5 E3*.5 | D3*.5 D4*.5 D4*.5 E4*.5 D4*.5 C4*.5 A3*.5 B3*.5 | C4 C4*.5 D4*.5 C4*.5 A3*.5 G3*.5 E3*.5 | F3*.5 E3*.5 D3*.5 C3*.5 A2 G2"
+[tune.parts.C]
+band = "C | G | C | C"
+play = "C4 C4*.5 D4*.5 C4*.5 A3*.5 G3*.5 E3*.5 | D3*.5 D4*.5 D4*.5 E4*.5 D4*.5 C4*.5 A3*.5 B3*.5 | C4 C4*.5 D4*.5 C4*.5 A3*.5 G3*.5 E3*.5 | F3*.5 E3*.5 D3*.5 C3*.5 A2 G2"
+[tune.parts.Z]
+band = "C"
+play = "-*4"

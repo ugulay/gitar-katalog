@@ -1,0 +1,27 @@
+[[tune]]
+id = "the_high_road_to_linton"
+title = "The High Road to Linton"
+genre = "folk"
+level = 3
+bpm = 84
+beats = 4
+source = "Aird's Airs (1778-1801)"
+form = "A:soft B:soft C:groove D:groove B:groove C:full E:full Z:end"
+[tune.parts.A]
+band = "G | G | C | G"
+play = "-*3.5 C4*.5 | B3*.5 D4*.5 D4*.5 E4*.5 G4 G4*.5 D4*.5 | E4 E4*.5 D4*.5 G4 G4*.5 D4*.5 | B3*.5 D4*.5 D4*.5 E4*.5 G4 G4*.5 D4*.5"
+[tune.parts.B]
+band = "C | G | C | G"
+play = "E4*.5 G4*.5 D4*.5 B3*.5 A3 G3*.5 C4*.5 | B3*.5 D4*.5 D4*.5 E4*.5 G4 G4*.5 D4*.5 | E4 E4*.5 D4*.5 G4 G4*.5 D4*.5 | B3*.5 D4*.5 D4*.5 E4*.5 G4 G4*.5 D4*.5"
+[tune.parts.C]
+band = "C | C | G | C"
+play = "E4*.5 G4*.5 D4*.5 B3*.5 A3 G3*.5 C4*.5 | B3*.5 D4*.5 D4*.5 F4*.5 E4*.5 C4*.5 C4*.5 E4*.5 | D4*.5 B3*.5 B3*.5 D4*.5 E4*.5 A3*.5 A3*.5 C4*.5 | B3*.5 D4*.5 D4*.5 G4*.5 E4*.5 C4*.5 C4*.5 E4*.5"
+[tune.parts.D]
+band = "G | G | C | G"
+play = "D4*.5 B3*.5 G4*.5 B3*.5 A3 G3*.5 C4*.5 | B3*.5 D4*.5 D4*.5 E4*.5 G4 G4*.5 D4*.5 | E4 E4*.5 D4*.5 G4 G4*.5 D4*.5 | B3*.5 D4*.5 D4*.5 E4*.5 G4 G4*.5 D4*.5"
+[tune.parts.E]
+band = "G"
+play = "D4*.5 B3*.5 G4*.5 B3*.5 A3 G3*.5 -*.5"
+[tune.parts.Z]
+band = "G"
+play = "-*4"

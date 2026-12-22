@@ -1,0 +1,24 @@
+# From the 6th string to the 1st; x is not played.
+[chords]
+Em = "0 2 2 0 0 0"
+D7 = "x x 0 2 1 2"
+Am7 = "x 0 2 0 1 0"
+
+[[tune]]
+id = "sicak_asfalt"
+title = "Sıcak Asfalt"
+by = "Gitar Öğretmeni"
+genre = "funk"
+level = 2
+bpm = 96
+beats = 4
+form = "A:soft A:groove B:groove A:full B:full Z:end"
+[tune.parts.A]
+band = "Em | Em | A7 | A7"
+play = "E2 -*.5 E2*.5 G2 A2 | E2 -*.5 E2*.5 D3 B2 | A2 -*.5 A2*.5 C3 D3 | A2 -*.5 A2*.5 E3 C#3"
+[tune.parts.B]
+band = "Am7 | Am7 | D7 | D7"
+play = "Am7*.5 -*.5 Am7 Am7*.5 -*.5 Am7 | Am7*.5 -*.5 Am7 Am7*.5 -*.5 Am7 | D7*.5 -*.5 D7 D7*.5 -*.5 D7 | D7*.5 -*.5 D7 D7*.5 -*.5 D7"
+[tune.parts.Z]
+band = "Em"
+play = "Em*4"

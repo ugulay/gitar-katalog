@@ -1,0 +1,30 @@
+[[tune]]
+id = "yeo_yeo"
+title = "Yeo Yeo"
+genre = "folk"
+level = 1
+bpm = 96
+beats = 4
+source = "Aird's Airs (1778-1801)"
+form = "A:soft B:soft C:soft D:groove E:groove B:groove C:groove D:groove F:groove Z:end"
+[tune.parts.A]
+band = "G | G | Am | G"
+play = "-*3 D4 | G3 D4 B3 E4 | C4 A3 A3 D4 | G3 D4 B3 E4"
+[tune.parts.B]
+band = "Am | G | C | G"
+play = "C4*2 A3 D4 | G3 D4 B3 E4 | C4 G3 A3 D4 | G3 C4 B3 D4"
+[tune.parts.C]
+band = "C | C | D | C"
+play = "E4*2 C4*2 | G4*3 E4 | F#4*2 D4*2 | G4*3 E4"
+[tune.parts.D]
+band = "D | G | C | G"
+play = "F#4*2 D4 - | G4 B3 B3 G4 | E4 C4 C4 E4 | D4 C4 B3 A3"
+[tune.parts.E]
+band = "G | G | Am | G"
+play = "B3*2 G3 D4 | G3 D4 B3 E4 | C4 A3 A3 D4 | G3 D4 B3 E4"
+[tune.parts.F]
+band = "G"
+play = "B3*2 G3 -"
+[tune.parts.Z]
+band = "G"
+play = "-*4"

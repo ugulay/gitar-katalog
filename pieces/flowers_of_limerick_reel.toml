@@ -1,0 +1,30 @@
+[[tune]]
+id = "flowers_of_limerick_reel"
+title = "Flowers of Limerick Reel"
+genre = "folk"
+level = 3
+bpm = 88
+beats = 4
+source = "Ryan's Mammoth Collection (1883)"
+form = "A:soft B:soft C:soft B:groove D:groove E:groove D:groove E:full F:full Z:end"
+[tune.parts.A]
+band = "C | C | G | G"
+play = "-*3 C3*.5 B2*.5 | G2*.5 C3*.5 C3*.5 B2*.5 C3 C3*.5 D#3*.5 | D3*.5 A#2*.5 F3*.5 B2*.5 G3*.5 B2*.5 F3*.5 B2*.5 | G2*.5 A#2*.5 B2*.5 A2*.5 B2 B2*.5 C3*.5"
+[tune.parts.B]
+band = "G | C | C | G"
+play = "D3*.5 B2*.5 F3*.5 B2*.5 G3*.5 B2*.5 F3*.5 B2*.5 | G2 C3*.5 B2*.5 C3 C3*.5 D3*.5 | D#3*.5 D3*.5 E3*.5 F3*.5 G3*.5 F#3*.5 G3*.5 A3*.5 | A#3*.5 A3*.5 B3*.5 G3*.5 F3*.5 D3*.5 B2*.5 D3*.5"
+[tune.parts.C]
+band = "C | C | G | G"
+play = "D#3*.5 G3*.5 F3*.5 D3*.5 C3 C3*.5 B2*.5 | G2*.5 C3*.5 C3*.5 B2*.5 C3 C3*.5 D#3*.5 | D3*.5 A#2*.5 F3*.5 B2*.5 G3*.5 B2*.5 F3*.5 B2*.5 | G2*.5 A#2*.5 B2*.5 A2*.5 B2 B2*.5 C3*.5"
+[tune.parts.D]
+band = "C | C | C | G"
+play = "D#3*.5 G3*.5 F3*.5 D3*.5 C3 C3 | C3*1.5 C4*.5 C4*.5 B3*.5 C4*.5 D4*.5 | D#4*.5 C4*.5 D4*.5 C4*.5 E4*.5 C4*.5 D4*.5 C4*.5 | B2*1.5 A#3*.5 B3*.5 A3*.5 B3*.5 C4*.5"
+[tune.parts.E]
+band = "G | C | C | G"
+play = "D4*.5 B3*.5 C4*.5 B3*.5 D4*.5 B3*.5 C4*.5 B3*.5 | C3*1.5 C4*.5 C4*.5 B3*.5 C4*.5 D4*.5 | D#4*.5 C4*.5 D4*.5 C4*.5 E4*.5 C4*.5 D4*.5 C4*.5 | A#3*.5 A3*.5 B3*.5 G3*.5 F3*.5 D3*.5 B2*.5 D3*.5"
+[tune.parts.F]
+band = "C"
+play = "D#3*.5 G3*.5 F3*.5 D3*.5 C3 -"
+[tune.parts.Z]
+band = "C"
+play = "-*4"

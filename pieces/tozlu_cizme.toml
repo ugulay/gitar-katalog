@@ -1,0 +1,22 @@
+# From the 6th string to the 1st; x is not played.
+[chords]
+G = "3 2 0 0 0 3"
+
+[[tune]]
+id = "tozlu_cizme"
+title = "Tozlu Çizme"
+by = "Gitar Öğretmeni"
+genre = "country"
+level = 2
+bpm = 108
+beats = 4
+form = "A:soft B:groove A:groove B:full Z:end"
+[tune.parts.A]
+band = "G | C | D | G"
+play = "G2 B2 D3 G3 | C3 E3 G3 E3 | D3 F#3 A3 F#3 | G2 B2 G2*2"
+[tune.parts.B]
+band = "G | C | D | G"
+play = "B3*.5 D4*.5 G4 D4 B3 | C4*.5 E4*.5 G4 E4 C4 | D4*.5 E4*.5 F#4 A3 F#3 | G3 B3 G3*2"
+[tune.parts.Z]
+band = "G"
+play = "G*4"

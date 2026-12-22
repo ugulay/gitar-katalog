@@ -1,0 +1,15 @@
+[[tune]]
+id = "little_brown_jug"
+title = "Little Brown Jug"
+composer = "Winner"
+genre = "country"
+level = 2
+bpm = 92
+beats = 4
+form = "A:soft A:groove A:groove A:full Z:end"
+[tune.parts.A]
+band = "C | F | G | C"
+play = "E3 G3 G3*2 | F3 A3 A3*2 | B2*.5 B2*.5 B2 A2 B2 | C3*4"
+[tune.parts.Z]
+band = "C"
+play = "-*4"

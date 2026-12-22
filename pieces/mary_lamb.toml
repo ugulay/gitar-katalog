@@ -1,0 +1,17 @@
+[[tune]]
+id = "mary_lamb"
+title = "Mary Had a Little Lamb"
+genre = "children"
+level = 1
+bpm = 96
+beats = 4
+form = "A:soft B:groove A:groove B:groove Z:end"
+[tune.parts.A]
+band = "G | G | D | G"
+play = "B3 A3 G3 A3 | B3 B3 B3*2 | A3 A3 A3*2 | B3 D4 D4*2"
+[tune.parts.B]
+band = "G | G | D | G"
+play = "B3 A3 G3 A3 | B3 B3 B3 B3 | A3 A3 B3 A3 | G3*4"
+[tune.parts.Z]
+band = "G"
+play = "-*4"

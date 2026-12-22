@@ -1,0 +1,18 @@
+[[tune]]
+id = "son_vapur"
+title = "Son Vapur"
+by = "Gitar Öğretmeni"
+genre = "jazz"
+level = 1
+bpm = 76
+beats = 4
+form = "A:soft B:soft A:groove B:groove A:soft Z:end"
+[tune.parts.A]
+band = "Am7 | Dm7 | G7 | Cmaj7"
+play = "C4*2 A3*2 | D4*2 F4*2 | F4 D4 B3*2 | E4*4"
+[tune.parts.B]
+band = "F | E7 | Am7 | Am7"
+play = "A3 C4 F4*2 | E4 D4 B3*2 | C4 B3 A3 G3 | A3*4"
+[tune.parts.Z]
+band = "Am7"
+play = "-*4"

@@ -1,0 +1,33 @@
+[[tune]]
+id = "logie_o_buchan"
+title = "Logie O' Buchan"
+genre = "folk"
+level = 2
+bpm = 92
+beats = 3
+source = "Aird's Airs (1778-1801)"
+form = "A:soft B:soft C:soft D:groove E:groove B:groove F:groove D:full G:full Z:end"
+[tune.parts.A]
+band = "C | C | C | F"
+play = "-*2 G3*.5 F3*.5 | E3*1.5 F3*.5 G3 | G3*.5 E4*1.5 D4 | C4 A3 A3"
+[tune.parts.B]
+band = "F | C | C | C"
+play = "A3*2 G3*.5 F3*.5 | E3*1.5 F3*.5 G3 | G3*.5 C4*1.5 D4 | E4 C4 C4"
+[tune.parts.C]
+band = "C | C | C | F"
+play = "C4*2 C4*.5 D4*.5 | E4*1.5 D4*.5 E4 | G4*2 E4*.5 D4*.5 | C4 A3 B3"
+[tune.parts.D]
+band = "C | C | G | Am"
+play = "C4*2 C4*.5 D4*.5 | E4*1.5 F4*.5 E4 | D4 C4 D4 | E4*1.5 C4*.5 A3"
+[tune.parts.E]
+band = "F | C | C | F"
+play = "A3*2 G3*.5 F3*.5 | E3*1.5 F3*.5 G3 | G3*.5 E4*1.5 D4 | C4 A3 A3"
+[tune.parts.F]
+band = "C | C | C | F"
+play = "C4*2 C4*.5 D4*.5 | E4*1.5 D4*.5 E4 | G4 E4*1.5 D4*.5 | C4 A3 B3"
+[tune.parts.G]
+band = "C"
+play = "C4*2 -"
+[tune.parts.Z]
+band = "C"
+play = "-*3"

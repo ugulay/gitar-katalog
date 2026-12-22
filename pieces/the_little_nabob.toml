@@ -1,0 +1,24 @@
+[[tune]]
+id = "the_little_nabob"
+title = "The Little Nabob"
+genre = "folk"
+level = 2
+bpm = 92
+beats = 4
+source = "Aird's Airs (1778-1801)"
+form = "A:soft B:soft A:soft B:groove C:groove D:groove A:groove B:groove A:groove B:full C:full D:full Z:end"
+[tune.parts.A]
+band = "G | G | C | C"
+play = "D4 D4 B3 B3 | G3*2 G3*2 | E4 F#4 G4 E4 | E4*2 D4*2"
+[tune.parts.B]
+band = "G | G | D | G"
+play = "D4 D4 B3 B3 | G3*2 G3 B3 | A3 G3 A3 B3 | G3*2 G3*2"
+[tune.parts.C]
+band = "D | Am | G | G"
+play = "A3 G3 A3 B3 | C4*2 A3*2 | B3*1.5 A3*.5 B3 C4 | D4*2 B3*2"
+[tune.parts.D]
+band = "G | C | G | G"
+play = "G4 G4 D4*2 | E4 E4 C4*2 | B3 A3 G3 F#3 | G3*2 G3*2"
+[tune.parts.Z]
+band = "G"
+play = "-*4"

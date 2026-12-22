@@ -1,0 +1,24 @@
+# From the 6th string to the 1st; x is not played.
+[chords]
+E = "0 2 2 1 0 0"
+D = "x x 0 2 3 2"
+A = "x 0 2 2 2 0"
+
+[[tune]]
+id = "summer_road"
+title = "Yaz Yolu"
+genre = "country"
+by = "Gitar Öğretmeni"
+level = 2
+bpm = 96
+beats = 4
+form = "A:soft B:soft A:groove B:full A:full Z:end"
+[tune.parts.A]
+band = "A | D | A | E"
+play = "A*2 A*2 | D*2 D*2 | A*2 A*2 | E*2 E*2"
+[tune.parts.B]
+band = "A | D | E | A"
+play = "C#4 E4 A3*2 | D4 F#4 D4*2 | E4 D4 B3 G#3 | A3*4"
+[tune.parts.Z]
+band = "A"
+play = "A*4"

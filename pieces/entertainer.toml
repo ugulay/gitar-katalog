@@ -1,0 +1,27 @@
+[[tune]]
+id = "entertainer"
+title = "The Entertainer"
+composer = "Joplin"
+genre = "jazz"
+level = 3
+bpm = 84
+beats = 4
+form = "A:soft B:soft C:groove D:groove E:full Z:end"
+[tune.parts.A]
+band = "G | G | G | G"
+play = "-*3 A2*.5 A#2*.5 | B2*.5 G3 B2*.5 G3*.5 B2*.5 G3 | _*3 G3*.5 A3*.5 | A#3*.5 B3*.5 G3*.5 A3*.5 B3 F#3*.5 A3*.5"
+[tune.parts.B]
+band = "G | G | G | Em"
+play = "_*.5 G3*2.5 A2*.5 A#2*.5 | B2*.5 G3 B2*.5 G3*.5 B2*.5 G3 | _*3 E3*.5 D3*.5 | C#3*.5 E3*.5 G3*.5 B3*.5 A3*.5 G3*.5 E3*.5 A3*.5"
+[tune.parts.C]
+band = "D | G | G | G"
+play = "_*3 A2*.5 A#2*.5 | B2*.5 G3 B2*.5 G3*.5 B2*.5 G3 | _*3 G3*.5 A3*.5 | A#3*.5 B3*.5 G3*.5 A3*.5 B3 F#3*.5 A3*.5"
+[tune.parts.D]
+band = "G | G | G | G"
+play = "_*.5 G3*2.5 G3*.5 A3*.5 | B3*.5 G3*.5 A3*.5 B3 G3*.5 A3*.5 G3*.5 | B3*.5 G3*.5 A3*.5 B3 G3*.5 A3*.5 G3*.5 | B3*.5 G3*.5 A3*.5 B3*1.5 F#3*.5 A3*.5"
+[tune.parts.E]
+band = "G"
+play = "_*.5 G3*2.5 -"
+[tune.parts.Z]
+band = "G"
+play = "-*4"

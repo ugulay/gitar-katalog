@@ -1,0 +1,26 @@
+# From the 6th string to the 1st; x is not played.
+[chords]
+Am = "x 0 2 2 1 0"
+
+[[tune]]
+id = "swan_lake"
+title = "Kuğu Gölü"
+genre = "classical"
+composer = "Çaykovski"
+level = 2
+bpm = 84
+beats = 4
+form = "A:soft B:soft A:full B:full Z:end"
+[tune.parts.A]
+band = "Am | Am | Am F | Dm E"
+play = """
+E4*2 A3*.5 B3*.5 C4*.5 D4*.5 | E4*1.5 C4*.5 E4*1.5 C4*.5
+| E4*1.5 A3*.5 C4*.5 A3*.5 F3*.5 C4*.5 | A3*2.5 D4*.5 C4*.5 B3*.5"""
+[tune.parts.B]
+band = "Am | Am | Am F | Am"
+play = """
+E4*2 A3*.5 B3*.5 C4*.5 D4*.5 | E4*1.5 C4*.5 E4*1.5 C4*.5
+| E4*1.5 A3*.5 C4*.5 A3*.5 F3*.5 C4*.5 | A3*4"""
+[tune.parts.Z]
+band = "Am"
+play = "Am*4"

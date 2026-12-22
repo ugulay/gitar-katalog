@@ -1,0 +1,23 @@
+[[tune]]
+id = "good_king"
+title = "Good King Wenceslas"
+genre = "holiday"
+level = 1
+bpm = 96
+beats = 4
+form = "A:soft A:soft B:groove C:groove D:groove Z:end"
+[tune.parts.A]
+band = "C | C | F | F"
+play = "C4 C4 C4 D4 | C4 C4 G3*2 | A3 G3 A3 B3 | C4*2 C4*2"
+[tune.parts.B]
+band = "C | C | F | F"
+play = "G4 F4 E4 D4 | E4 D4 C4*2 | A3 G3 A3 B3 | C4*2 C4*2"
+[tune.parts.C]
+band = "G | C | C | F"
+play = "G3 G3 A3 B3 | C4 C4 D4*2 | G4 F4 E4 D4 | C4*2 F4*2"
+[tune.parts.D]
+band = "C"
+play = "C4*4"
+[tune.parts.Z]
+band = "C"
+play = "-*4"

@@ -1,0 +1,30 @@
+[[tune]]
+id = "rising_sun_reel"
+title = "Rising Sun Reel"
+genre = "folk"
+level = 2
+bpm = 92
+beats = 4
+source = "Ryan's Mammoth Collection (1883)"
+form = "A:soft B:soft A:soft B:groove C:groove D:groove C:groove E:full F:full Z:end"
+[tune.parts.A]
+band = "C | C | C | G"
+play = "C4*2 C4 G3 | E3 F3 G3 B3 | C4*2 C4 G3 | B3 C4 D4 E4"
+[tune.parts.B]
+band = "C | C | G | G"
+play = "C4*2 C4 G3 | E3 F3 G3 E3 | D3 D4 D4 C4 | B3 C4 D4 E4"
+[tune.parts.C]
+band = "C | C | C | G"
+play = "C4*2 G4 C4 | E4 C4 G4 C4 | C4*2 G4 C4 | B3 C4 D4 E4"
+[tune.parts.D]
+band = "C | C | F | G"
+play = "C4*2 G4 C4 | E4 C4 G4 C4 | F4 E4 D4 C4 | B3 C4 D4 E4"
+[tune.parts.E]
+band = "F | F | G | C"
+play = "A4 F4 G4 E4 | F4 D4 E4 C4 | D4 C4 B3 A3 | G3 F4 E4 D4"
+[tune.parts.F]
+band = "G | C"
+play = "D4 A3 B3 G3 | C4*2 - -"
+[tune.parts.Z]
+band = "C"
+play = "-*4"

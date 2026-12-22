@@ -1,0 +1,18 @@
+[[tune]]
+id = "agir_adim"
+title = "Ağır Adım"
+by = "Gitar Öğretmeni"
+genre = "metal"
+level = 1
+bpm = 80
+beats = 4
+form = "A:soft A:groove B:groove A:full Z:end"
+[tune.parts.A]
+band = "Em | Em | F | Em"
+play = "E2*2 F2*2 | E2*2 G2*2 | F2*2 E2*2 | E2*4"
+[tune.parts.B]
+band = "Em | G | F | Em"
+play = "E2 E2 F2 E2 | G2 G2 F2 E2 | F2 F2 G2 F2 | E2*4"
+[tune.parts.Z]
+band = "Em"
+play = "-*4"

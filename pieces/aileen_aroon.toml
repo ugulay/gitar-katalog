@@ -1,0 +1,30 @@
+[[tune]]
+id = "aileen_aroon"
+title = "Aileen Aroon"
+genre = "folk"
+level = 2
+bpm = 92
+beats = 3
+source = "Aird's Airs (1778-1801)"
+form = "A:soft B:soft C:groove D:groove E:groove F:full Z:end"
+[tune.parts.A]
+band = "G | C | G | C"
+play = "G3 A3 B3 | C4*1.5 D4*.5 E4 | G3 A3 B3 | C4*2 G3"
+[tune.parts.B]
+band = "Dm | G | G | C"
+play = "A3*.5 G3*.5 A3*.5 C4*.5 D4 | D4 D4 E4 | G3 A3 B3 | C4*3"
+[tune.parts.C]
+band = "F | F | C | C"
+play = "F4*.5 E4*.5 F4*.5 G4*.5 F4 | F4 F3 F3 | E4*.5 D4*.5 E4*.5 F4*.5 E4 | E4 G3 G3"
+[tune.parts.D]
+band = "F | C | G | G"
+play = "F4*.5 E4*.5 F4*.5 G4*.5 F4 | E4*.5 D4*.5 E4*.5 F4*.5 E4 | D4*.5 C4*.5 D4*.5 E4*.5 D4*.5 E4*.5 | D4 C4*.5 B3*.5 A3*.5 G3*.5"
+[tune.parts.E]
+band = "C | G | C | G"
+play = "G4*3 | A4*.5 G4*.5 F4*.5 E4*.5 D4*.5 B3*.5 | C4*1.5 D4*.5 E4 | G3 A3 B3"
+[tune.parts.F]
+band = "C"
+play = "C4*3"
+[tune.parts.Z]
+band = "C"
+play = "-*3"

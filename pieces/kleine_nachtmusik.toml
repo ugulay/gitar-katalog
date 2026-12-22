@@ -1,0 +1,18 @@
+[[tune]]
+id = "kleine_nachtmusik"
+title = "Eine kleine Nachtmusik"
+composer = "Mozart"
+genre = "classical"
+level = 1
+bpm = 96
+beats = 4
+form = "A:soft B:groove A:groove B:groove Z:end"
+[tune.parts.A]
+band = "C | C | C | C"
+play = "C4*2 - G3 | C4*2 - G3 | C4 G3 C4 E4 | G4*2 -*2"
+[tune.parts.B]
+band = "Dm | Dm | Dm | C"
+play = "F4*2 - D4 | F4*2 - D4 | F4 D4 B3 D4 | G3*2 -*2"
+[tune.parts.Z]
+band = "C"
+play = "-*4"

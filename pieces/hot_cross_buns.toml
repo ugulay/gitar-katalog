@@ -1,0 +1,17 @@
+[[tune]]
+id = "hot_cross_buns"
+title = "Hot Cross Buns"
+genre = "children"
+level = 1
+bpm = 96
+beats = 4
+form = "A:soft B:groove A:groove B:groove Z:end"
+[tune.parts.A]
+band = "G | G | G | G"
+play = "B3*2 A3*2 | G3*4 | B3*2 A3*2 | G3*4"
+[tune.parts.B]
+band = "G | D | G | G"
+play = "G3 G3 G3 G3 | A3 A3 A3 A3 | B3*2 A3*2 | G3*4"
+[tune.parts.Z]
+band = "G"
+play = "-*4"

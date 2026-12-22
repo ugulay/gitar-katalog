@@ -1,0 +1,30 @@
+[[tune]]
+id = "ships_are_sailing_reel"
+title = "Ships Are Sailing Reel"
+genre = "folk"
+level = 3
+bpm = 88
+beats = 4
+source = "Ryan's Mammoth Collection (1883)"
+form = "A:soft B:soft C:groove B:groove D:groove E:full F:full Z:end"
+[tune.parts.A]
+band = "Am | Am | G | Am"
+play = "-*3 E3*.5 D3*.5 | E3*.5 A3*.5 A3*.5 G3*.5 E3*.5 F#3*.5 G3*.5 E3*.5 | D3 B2*.5 G2*.5 D3*.5 G2*.5 B2*.5 G2*.5 | A2*.5 G#2*.5 A2*.5 B2*.5 C3*.5 B2*.5 C3*.5 D3*.5"
+[tune.parts.B]
+band = "Am | Am | G | Am"
+play = "E3*.5 A3*.5 A3*.5 B3*.5 C4*.5 B3*.5 A3*.5 G3*.5 | E3*.5 A3*.5 A3*.5 G3*.5 E3*.5 F#3*.5 G3*.5 E3*.5 | D3 B2*.5 G2*.5 D3*.5 G2*.5 B2*.5 G2*.5 | A2*.5 G#2*.5 A2*.5 B2*.5 C3*.5 B2*.5 C3*.5 D3*.5"
+[tune.parts.C]
+band = "Am | Am | G | Am"
+play = "E3*.5 A3*.5 A3*.5 G#3*.5 A3 E3*.5 D3*.5 | E3*.5 A3*.5 A3*.5 G3*.5 E3*.5 F#3*.5 G3*.5 E3*.5 | D3 B2*.5 G2*.5 D3*.5 G2*.5 B2*.5 G2*.5 | A2*.5 G#2*.5 A2*.5 B2*.5 C3*.5 B2*.5 C3*.5 D3*.5"
+[tune.parts.D]
+band = "Am | Am | G | Am"
+play = "E3*.5 A3*.5 A3*.5 G#3*.5 A3 A3*.5 B3*.5 | C4*.5 B3*.5 C4*.5 D4*.5 E4*.5 C4*.5 A3*.5 C4*.5 | B3*.5 A3*.5 B3*.5 C4*.5 D4*.5 B3*.5 G3*.5 B3*.5 | C4*.5 B3*.5 C4*.5 D4*.5 E4*.5 C4*.5 A3*.5 C4*.5"
+[tune.parts.E]
+band = "G | Am | G | Am"
+play = "D4*.5 B3*.5 G3*.5 B3*.5 A3 A3*.5 B3*.5 | C4*.5 B3*.5 C4*.5 D4*.5 E4*.5 C4*.5 A3*.5 C4*.5 | B3*.5 A3*.5 B3*.5 C4*.5 D4*.5 B3*.5 G3*.5 B3*.5 | C4*.5 C4*.5 E4*.5 C4*.5 B3*.5 B3*.5 D4*.5 B3*.5"
+[tune.parts.F]
+band = "Am"
+play = "A3*.5 C4*.5 B3*.5 D4*.5 C4*.5 B3*.5 A3*.5 G3*.5"
+[tune.parts.Z]
+band = "Am"
+play = "-*4"

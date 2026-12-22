@@ -1,0 +1,24 @@
+[[tune]]
+id = "the_weavers_march"
+title = "The Weavers March"
+genre = "folk"
+level = 3
+bpm = 84
+beats = 4
+source = "Aird's Airs (1778-1801)"
+form = "A:soft B:groove C:groove D:full Z:end"
+[tune.parts.A]
+band = "C | F | F | Dm"
+play = "G3*.5 A3*.5 G3*.5 F3*.5 E3 F3*.5 G3*.5 | A3 A3 G3*2 | A3*.5 B3*.5 C4*.5 B3*.5 A3 A3 | F4 E4 D4*2"
+[tune.parts.B]
+band = "C | C | G | G"
+play = "G3*.5 A3*.5 G3*.5 F3*.5 E3 F3*.5 G3*.5 | A3 A3 G3*2 | A3*.5 B3*.5 C4*.5 A3*.5 B3 C4*.5 D4*.5 | D4*2 C4*2"
+[tune.parts.C]
+band = "C | C | F | Dm"
+play = "E4 F4*.5 E4*.5 D4 E4*.5 D4*.5 | C4*.5 E4*.5 D4*.5 C4*.5 B3 A3*.5 G3*.5 | A3*.5 B3*.5 C4*.5 B3*.5 A3 A3 | F4 E4 D4*2"
+[tune.parts.D]
+band = "C | F | F | C"
+play = "G3*.5 A3*.5 G3*.5 F3*.5 E3 F3*.5 G3*.5 | A3 A3 G3*2 | A3*.5 B3*.5 C4*.5 A3*.5 B3 C4*.5 D4*.5 | D4*2 C4*2"
+[tune.parts.Z]
+band = "C"
+play = "-*4"

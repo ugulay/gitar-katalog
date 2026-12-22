@@ -1,0 +1,18 @@
+[[tune]]
+id = "aura_lee"
+title = "Aura Lee"
+genre = "folk"
+composer = "George R. Poulton"
+level = 1
+bpm = 80
+beats = 4
+form = "A:soft A:groove B:soft A:full Z:end"
+[tune.parts.A]
+band = "G | A7 | D7 | G"
+play = "D3 G3 F#3 G3 | A3 E3 A3*2 | G3 F#3 E3 F#3 | G3*4"
+[tune.parts.B]
+band = "G | G | G D | G"
+play = "B3 B3 B3*2 | B3 B3 B3*2 | B3 A3 G3 A3 | B3*4"
+[tune.parts.Z]
+band = "G"
+play = "-*4"

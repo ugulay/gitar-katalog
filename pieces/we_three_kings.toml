@@ -1,0 +1,21 @@
+[[tune]]
+id = "we_three_kings"
+title = "We Three Kings"
+composer = "Hopkins"
+genre = "holiday"
+level = 1
+bpm = 96
+beats = 3
+form = "A:soft A:soft B:groove C:groove A:groove A:groove B:groove C:groove Z:end"
+[tune.parts.A]
+band = "Am | Am | G | Am"
+play = "E4*2 D4 | C4*2 A3 | B3 C4 B3 | A3*3"
+[tune.parts.B]
+band = "Am | G | Am | C"
+play = "C4*2 C4 | D4*2 D4 | E4*2 E4 | G4 F4 E4"
+[tune.parts.C]
+band = "G | Am | Am | Am"
+play = "D4 E4 D4 | C4*2 B3 | A3*3 | _*3"
+[tune.parts.Z]
+band = "Am"
+play = "-*3"

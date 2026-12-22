@@ -1,0 +1,33 @@
+[[tune]]
+id = "all_in_the_downs"
+title = "All in the Downs"
+genre = "folk"
+level = 2
+bpm = 92
+beats = 3
+source = "Aird's Airs (1778-1801)"
+form = "A:soft B:soft C:groove D:groove E:groove F:full G:full Z:end"
+[tune.parts.A]
+band = "Am | Am | Am | Am"
+play = "E3 A3 B3 | C4 B3 A3 | A3 G#3*.5 A3*.5 B3 | E3*3"
+[tune.parts.B]
+band = "Dm | Am | G | Am"
+play = "F3 E3 D3 | C3 B2 A2 | C3*.5 D3*.5 D3*2 | E3*3"
+[tune.parts.C]
+band = "Am | Am | G | Am"
+play = "E3 A3 B3 | C4 B3 A3 | C4*.5 D4*.5 D4*2 | E4*3"
+[tune.parts.D]
+band = "Am | C | G | Am"
+play = "E4 D4 C4 | G3*2 C4 | D4 B3*2 | C4*3"
+[tune.parts.E]
+band = "Am | G | Am | G"
+play = "E4 D4 C4 | D4 C4 B3 | C4 B3 A3 | G3 A3 B3"
+[tune.parts.F]
+band = "Am | Am | C | E"
+play = "E3*3 | C3 E3 F3 | G3 F3 E3 | E3 A3 B3"
+[tune.parts.G]
+band = "Am | Am | E | Am"
+play = "C4 B3 E4 | E3*2 A3 | B3 G#3*2 | A3*3"
+[tune.parts.Z]
+band = "Am"
+play = "-*3"

@@ -1,0 +1,21 @@
+[[tune]]
+id = "the_soldiers_wedding"
+title = "The Soldier's Wedding"
+genre = "folk"
+level = 3
+bpm = 84
+beats = 4
+source = "Aird's Airs (1778-1801)"
+form = "A:soft A:soft A:soft A:groove B:groove C:groove A:groove A:groove A:groove A:full B:full C:full Z:end"
+[tune.parts.A]
+band = "C | C | G | C"
+play = "G3 C4*.5 D4*.5 C4 C4 | B3*.5 C4*.5 D4*.5 B3*.5 C4 C4 | D4*.5 E4*.5 F4*.5 D4*.5 C4*.5 B3*.5 A3*.5 G3*.5 | C4 C4*.5 D4*.5 C4*2"
+[tune.parts.B]
+band = "C | C | F | C"
+play = "E4 E4*.5 F4*.5 E4 D4 | C4 C4*.5 D4*.5 C4 B3 | A3 A3*.5 C4*.5 G3 C4 | E4*.5 C4*.5 G4*.5 E4*.5 E4 D4"
+[tune.parts.C]
+band = "C | C | Am | C"
+play = "E4 E4*.5 F4*.5 E4 D4 | C4 C4*.5 D4*.5 C4 B3 | A3*.5 B3*.5 C4*.5 A3*.5 D4 E4 | C4*4"
+[tune.parts.Z]
+band = "C"
+play = "-*4"

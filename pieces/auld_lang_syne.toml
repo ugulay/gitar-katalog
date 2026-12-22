@@ -1,0 +1,25 @@
+[[tune]]
+id = "auld_lang_syne"
+title = "Auld Lang Syne"
+genre = "holiday"
+composer = ""
+level = 2
+bpm = 96
+beats = 4
+form = "P:soft A:soft B:groove A:full B:full Z:end"
+[tune.parts.P]
+band = "G"
+play = "-*3 D3"
+[tune.parts.A]
+band = "G | D | G | C | G | D | C D | G"
+play = """
+G3*1.5 G3*.5 G3 B3 | A3*1.5 G3*.5 A3 B3 | G3*1.5 G3*.5 B3 D4 | E4*3 E4
+| D4*1.5 B3*.5 B3 G3 | A3*1.5 G3*.5 A3 B3 | G3*1.5 E3*.5 E3 D3 | G3*3 E4"""
+[tune.parts.B]
+band = "G | D | G | C | G | D | C D | G"
+play = """
+D4*1.5 B3*.5 B3 G3 | A3*1.5 G3*.5 A3 E4 | D4*1.5 B3*.5 B3 D4 | E4*3 E4
+| D4*1.5 B3*.5 B3 G3 | A3*1.5 G3*.5 A3 B3 | G3*1.5 E3*.5 E3 D3 | G3*3 D3"""
+[tune.parts.Z]
+band = "G"
+play = "G3*4"

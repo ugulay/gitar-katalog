@@ -1,0 +1,35 @@
+[[tune]]
+id = "my_bonnie"
+title = "My Bonnie"
+genre = "folk"
+level = 1
+bpm = 96
+beats = 3
+form = "A:soft B:soft C:soft D:groove E:groove F:groove E:groove G:groove H:groove Z:end"
+[tune.parts.A]
+band = "C | C | Dm | C"
+play = "-*2 G3 | E4 D4 C4 | D4 C4 A3 | G3 E3*2"
+[tune.parts.B]
+band = "C | C | C | G"
+play = "_*2 G3 | E4 D4 C4 | C4 B3 C4 | D4*3"
+[tune.parts.C]
+band = "G | C | Dm | C"
+play = "_*2 G3 | E4 D4 C4 | D4 C4 A3 | G3 E3*2"
+[tune.parts.D]
+band = "C | F | G | C"
+play = "_*2 G3 | A3 D4 C4 | B3 A3 B3 | C4*3"
+[tune.parts.E]
+band = "C | C | C | F"
+play = "_*3 | G3*3 | C4*3 | A3*3"
+[tune.parts.F]
+band = "G | G | G | C"
+play = "D4*2 D4 | B3 B3 B3 | B3 A3 B3 | C4 D4 E4"
+[tune.parts.G]
+band = "G | G | G | C"
+play = "D4*2 D4 | B3 B3 B3 | B3 A3 B3 | C4*3"
+[tune.parts.H]
+band = "C"
+play = "_*3"
+[tune.parts.Z]
+band = "C"
+play = "-*3"

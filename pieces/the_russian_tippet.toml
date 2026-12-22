@@ -1,0 +1,27 @@
+[[tune]]
+id = "the_russian_tippet"
+title = "The Russian Tippet"
+genre = "folk"
+level = 2
+bpm = 92
+beats = 4
+source = "Aird's Airs (1778-1801)"
+form = "A:soft B:soft A:soft B:groove C:groove D:groove A:groove B:groove A:groove B:full E:full D:full Z:end"
+[tune.parts.A]
+band = "G | G | D | G"
+play = "D4*2 D4*2 | B3*2 G3*2 | A3 G3 A3 D4 | B3*2 G3*2"
+[tune.parts.B]
+band = "G | G | D | G"
+play = "D4*2 D4*2 | B3*2 G3*2 | A3 G3 A3 D4 | G3*4"
+[tune.parts.C]
+band = "Em | D | G | C"
+play = "E3 G3 D4 B3 | F#3 A3 D4 B3 | G3 B3 E4 D4 | C4 B3 A3 G3"
+[tune.parts.D]
+band = "C | D | G | G"
+play = "E3 G3 C4 A3 | F#3 A3 D4 C4 | B3 G4 A3 F#4 | G4*2 G4*2"
+[tune.parts.E]
+band = "Em | D | G | Am"
+play = "E3 G3 D4 B3 | F#3 A3 D4 B3 | G3 B3 E4 D4 | C4 B3 A3 G3"
+[tune.parts.Z]
+band = "G"
+play = "-*4"

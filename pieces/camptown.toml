@@ -1,0 +1,23 @@
+[[tune]]
+id = "camptown"
+title = "Camptown Races"
+genre = "country"
+level = 2
+bpm = 92
+beats = 4
+form = "A:soft B:groove C:groove D:full Z:end"
+[tune.parts.A]
+band = "G | Em | D | D"
+play = "D4 D4 B3 D4 | E4 D4 B3*2 | B3 A3*3 | B3 A3*3"
+[tune.parts.B]
+band = "G | G | G | G"
+play = "D4 D4 B3 D4 | E4 D4 B3*2 | A3 B3*.5 A3*.5 G3*2 | _*4"
+[tune.parts.C]
+band = "G | G | C | D"
+play = "G3*1.5 G3*.5 B3 D4 | G4*4 | E4*1.5 E4*.5 G4 E4 | D4*4"
+[tune.parts.D]
+band = "G | G | G | G"
+play = "D4 D4 B3*.5 B3*.5 D4 | E4 D4 B3*2 | A3 B3*.5 A3*.5 G3*2 | _*4"
+[tune.parts.Z]
+band = "G"
+play = "-*4"

@@ -1,0 +1,30 @@
+[[tune]]
+id = "limerick_lasses_reel"
+title = "Limerick Lasses Reel"
+genre = "folk"
+level = 3
+bpm = 88
+beats = 4
+source = "Ryan's Mammoth Collection (1883)"
+form = "A:soft B:soft C:groove D:groove E:groove F:full Z:end"
+[tune.parts.A]
+band = "C | Dm | C | F"
+play = "C4*.5 A3*.5 G3*.5 E3*.5 C3 D3*.5 E3*.5 | F3*.5 E3*.5 F3*.5 G3*.5 A3*.5 D3*.5 D3*.5 B3*.5 | C4*.5 A3*.5 G3*.5 E3*.5 C3 D3*.5 E3*.5 | F3*.5 A3*.5 G3*.5 E3*.5 C3 C3"
+[tune.parts.B]
+band = "C | Dm | C | F"
+play = "C4*.5 A3*.5 G3*.5 E3*.5 C3 D3*.5 E3*.5 | F3*.5 E3*.5 F3*.5 G3*.5 A3*.5 D3*.5 D3*.5 B3*.5 | C4*.5 A3*.5 G3*.5 E3*.5 C3 D3*.5 E3*.5 | F3*.5 A3*.5 G3*.5 F3*.5 E3*.5 G3*.5 A3*.5 B3*.5"
+[tune.parts.C]
+band = "C | F | F | C"
+play = "C4*.5 B3*.5 C4*.5 D4*.5 E4 D4*.5 C4*.5 | B3*.5 C4*.5 D4*.5 E4*.5 F4*.5 A3*.5 A3*.5 B3*.5 | C4*.5 E4*.5 F4*.5 G4*.5 A4 G4*.5 F4*.5 | E4*.5 G4*.5 D4*.5 F4*.5 E4*.5 C4*.5 C4*.5 B3*.5"
+[tune.parts.D]
+band = "C | C | F | C"
+play = "C4*.5 B3*.5 C4*.5 D4*.5 E4*.5 C4*.5 D4*.5 C4*.5 | B3*.5 C4*.5 D4*.5 E4*.5 F4*.5 E4*.5 F4*.5 G4*.5 | A4*.5 A3*.5 A4*.5 A3*.5 A4 G4*.5 F4*.5 | E4*.5 G4*.5 D4*.5 F4*.5 E4*.5 C4*.5 C4"
+[tune.parts.E]
+band = "C | G | C | Am"
+play = "G3*.5 C4*.5 A3*.5 C4*.5 G3*.5 C4*.5 A3*.5 C4*.5 | G3*.5 C4*.5 A3*.5 C4*.5 B3*.5 D4*.5 D4*.5 B3*.5 | G3*.5 C4*.5 A3*.5 C4*.5 G3*.5 C4*.5 A3*.5 C4*.5 | D4*.5 E4*.5 F4*.5 D4*.5 E4*.5 C4*.5 C4*.5 A3*.5"
+[tune.parts.F]
+band = "C | C | G | C"
+play = "G3*.5 C4*.5 A3*.5 C4*.5 G3*.5 C4*.5 A3*.5 C4*.5 | G3*.5 C4*.5 E4*.5 C4*.5 B3*.5 D4*.5 D4*.5 E4*.5 | F4*.5 E4*.5 D4*.5 B3*.5 C4*.5 B3*.5 A3*.5 G3*.5 | A3*.5 C4*.5 B3*.5 D4*.5 E4*.5 C4*.5 C4"
+[tune.parts.Z]
+band = "C"
+play = "-*4"

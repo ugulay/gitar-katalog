@@ -1,0 +1,24 @@
+[[tune]]
+id = "jumping_joan"
+title = "Jumping Joan"
+genre = "folk"
+level = 3
+bpm = 84
+beats = 4
+source = "Aird's Airs (1778-1801)"
+form = "A:soft B:groove C:groove D:full Z:end"
+[tune.parts.A]
+band = "C | G | C | F"
+play = "C4 G3*.5 E3*.5 C3 E3*.5 C3*.5 | A2 D3*.5 A2*.5 B2*.5 G2*.5 G2*.5 B2*.5 | C4 G3*.5 E3*.5 C3 E3*.5 C3*.5 | A2*.5 D3*.5 B2*.5 G2*.5 C3 C3"
+[tune.parts.B]
+band = "C | G | C | F"
+play = "C4 G3*.5 E3*.5 C3 E3*.5 C3*.5 | A2 D3*.5 A2*.5 B2*.5 G2*.5 G2*.5 B2*.5 | C4 G3*.5 E3*.5 C3 E3*.5 C3*.5 | A2*.5 D3*.5 B2*.5 G2*.5 C3 C3*.5 C4*.5"
+[tune.parts.C]
+band = "Am | G | F | C"
+play = "A3*.5 B3*.5 C4*.5 A3*.5 B3*.5 C4*.5 D4*.5 E4*.5 | C4*.5 B3*.5 C4*.5 A3*.5 B3*.5 G3*.5 G3*.5 B3*.5 | A3*.5 B3*.5 C4*.5 A3*.5 B3*.5 C4*.5 D4*.5 C4*.5 | B3*.5 A3*.5 B3*.5 G3*.5 C4 E3*.5 G3*.5"
+[tune.parts.D]
+band = "Am | G | F | C"
+play = "A3*.5 B3*.5 C4*.5 A3*.5 G3*.5 E3*.5 C4*.5 E3*.5 | F3*.5 A3*.5 E3*.5 G3*.5 D3*.5 B2*.5 A2*.5 G2*.5 | C3*.5 D3*.5 E3*.5 C3*.5 A2*.5 C3*.5 F3*.5 A3*.5 | G3*.5 E3*.5 F3*.5 D3*.5 C3 C3"
+[tune.parts.Z]
+band = "C"
+play = "-*4"

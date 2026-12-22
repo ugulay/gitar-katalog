@@ -1,0 +1,43 @@
+[[tune]]
+id = "the_jolly_ringers"
+title = "The Jolly Ringers"
+composer = "Dibdin"
+genre = "folk"
+level = 2
+bpm = 92
+beats = 4
+source = "Aird's Airs (1778-1801)"
+form = "A:soft B:soft C:soft D:groove E:groove F:groove G:groove H:full I:full J:full Z:end"
+[tune.parts.A]
+band = "C | G | C | G"
+play = "-*3 C4 | B3 A3 G3 F3 | E3 D3 C3 E4 | D4 C4 B3 A3"
+[tune.parts.B]
+band = "C | F | G | F"
+play = "G3*2 C3 G4 | F4 E4 D4 C4 | B3 A3 G3 F3 | F3 E3 F3 A3"
+[tune.parts.C]
+band = "C | G | F | G"
+play = "G3*2 C3 C4 | B3 C4 D4 E4 | F4 E4 D4 C4 | B3 C4 D4 E4"
+[tune.parts.D]
+band = "G | C | Am | F"
+play = "D4*2 G3 D4 | E4 C4 E4 G4 | C4 A3 C4 E4 | A3 F3 A3 C4"
+[tune.parts.E]
+band = "Dm | C | C | G"
+play = "F4*2 F4 D4 | E4 C4 E4 G4 | E4*2 C4*2 | B3 C4*.5 D4*.5 G3*2"
+[tune.parts.F]
+band = "F | C | F | G"
+play = "- C4 B3 A3 | G3 F3 E3 D3 | C3 A3 B3 C4 | D3 E3 F3 G3"
+[tune.parts.G]
+band = "F | C | F | C"
+play = "C3 B3 A3 A3 | F3 D3 G3 E3 | C3 C4 B3 A3 | G3 F3 E3 D3"
+[tune.parts.H]
+band = "C | F | G | G"
+play = "C3*2 - E4 | F4*2 F4*2 | D4*3 D4 | G4*2 G4*2"
+[tune.parts.I]
+band = "C | Dm | G | C"
+play = "E4*2 C4*2 | D4*2 E4 F4 | G3*2 B3*2 | C4*4"
+[tune.parts.J]
+band = "C"
+play = "C3*2 -*2"
+[tune.parts.Z]
+band = "C"
+play = "-*4"

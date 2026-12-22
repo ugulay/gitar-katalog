@@ -1,0 +1,21 @@
+[[tune]]
+id = "a_western_isle_air"
+title = "A Western Isle Air"
+genre = "folk"
+level = 3
+bpm = 84
+beats = 4
+source = "Aird's Airs (1778-1801)"
+form = "A:soft A:soft B:groove A:groove A:groove C:full Z:end"
+[tune.parts.A]
+band = "Em | Am | Em | Am"
+play = "E4 E4 D4*.5 B3*.5 B3 | C4*.5 A3*.5 A3 G3*.5 A3*.5 B3 | E4*.5 E4*.5 E4 D4*.5 B3*.5 B3 | C4*.5 A3*.5 A3 G3*.5 E3*.5 E3"
+[tune.parts.B]
+band = "Am | Am | Am | Am"
+play = "C4*.5 A3*.5 A3*.5 A3*.5 D4*.5 B3*.5 B3 | C4*.5 A3*.5 A3*.5 A3*.5 D4*.5 B3*.5 G3 | C4*.5 A3*.5 A3*.5 A3*.5 D4*.5 B3*.5 B3 | C4*.5 A3*.5 A3 G3*.5 E3*.5 E3"
+[tune.parts.C]
+band = "Am | Am | Am | Em"
+play = "C4*.5 A3*.5 A3*.5 A3*.5 D4*.5 B3*.5 B3 | C4*.5 A3*.5 A3*.5 A3*.5 D4*.5 B3*.5 G3 | C4*.5 A3*.5 A3*.5 A3*.5 D4*.5 B3*.5 B3 | C4*.5 A3*.5 A3 G3*.5 E3*.5 E3"
+[tune.parts.Z]
+band = "Em"
+play = "-*4"

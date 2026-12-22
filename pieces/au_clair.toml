@@ -1,0 +1,17 @@
+[[tune]]
+id = "au_clair"
+title = "Au clair de la lune"
+genre = "children"
+level = 1
+bpm = 96
+beats = 4
+form = "A:soft A:groove B:groove A:groove Z:end"
+[tune.parts.A]
+band = "G | G | G | G"
+play = "G3 G3 G3 A3 | B3*2 A3*2 | G3 B3 A3 A3 | G3*4"
+[tune.parts.B]
+band = "D | C | D | D"
+play = "A3 A3 A3 A3 | E3*2 E3*2 | A3 G3 F#3 E3 | D3*4"
+[tune.parts.Z]
+band = "G"
+play = "-*4"

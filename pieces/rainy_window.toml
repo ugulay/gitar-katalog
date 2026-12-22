@@ -1,0 +1,24 @@
+# From the 6th string to the 1st; x is not played.
+[chords]
+Am = "x 0 2 2 1 0"
+Dm = "x x 0 2 3 1"
+E7 = "0 2 0 1 0 0"
+
+[[tune]]
+id = "rainy_window"
+title = "Yağmurlu Cam"
+genre = "pop"
+by = "Gitar Öğretmeni"
+level = 2
+bpm = 80
+beats = 4
+form = "A:soft B:soft A:groove B:groove A:full Z:end"
+[tune.parts.A]
+band = "Am | Dm | E7 | Am"
+play = "Am*2 Am*2 | Dm*2 Dm*2 | E7*2 E7*2 | Am*2 Am*2"
+[tune.parts.B]
+band = "Am | Dm | E | Am"
+play = "A2 E3 A3 C4 | D3 A3 D4 F4 | E2 E3 G#3 B3 | A2 E3 A3*2"
+[tune.parts.Z]
+band = "Am"
+play = "Am*4"

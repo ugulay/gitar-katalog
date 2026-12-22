@@ -1,0 +1,24 @@
+[[tune]]
+id = "cape_cod_reel"
+title = "Cape Cod Reel"
+genre = "folk"
+level = 3
+bpm = 88
+beats = 4
+source = "Ryan's Mammoth Collection (1883)"
+form = "A:soft A:soft A:groove A:groove B:groove C:groove B:full D:full Z:end"
+[tune.parts.A]
+band = "E | E | E | E"
+play = "G#3*.5 E3*.5 G#3*.5 B3*.5 A3*.5 G#3*.5 A3*.5 C#4*.5 | E4*.5 C#4*.5 B3*.5 G#3*.5 F#3*.5 G#3*.5 E3*.5 B2*.5 | G#3*.5 E3*.5 G#3*.5 B3*.5 A3*.5 G#3*.5 A3*.5 C#4*.5 | E4*.5 C#4*.5 B3*.5 G#3*.5 F#3 E3"
+[tune.parts.B]
+band = "E | A | E | E"
+play = "E4 - G#3 - | E4*.5 B3*.5 C#4*.5 D#4*.5 E4*.5 D#4*.5 E4*.5 C#4*.5 | B3*.5 G#3*.5 E3*.5 G#3*.5 A3*.5 G#3*.5 A3*.5 C#4*.5 | E4*.5 C#4*.5 B3*.5 G#3*.5 F#3 E3"
+[tune.parts.C]
+band = "E | A | E | E"
+play = "E4*2 B3*2 | E4*.5 B3*.5 C#4*.5 D#4*.5 E4*.5 D#4*.5 E4*.5 C#4*.5 | B3*.5 E4*.5 G#4*.5 F#4*.5 E4*.5 D#4*.5 E4*.5 C#4*.5 | B3*.5 C#4*.5 D#4*.5 F#4*.5 E4 E2"
+[tune.parts.D]
+band = "E | A | E | E"
+play = "E4*2 B3*2 | E4*.5 B3*.5 C#4*.5 D#4*.5 E4*.5 D#4*.5 E4*.5 C#4*.5 | B3*.5 E4*.5 G#4*.5 F#4*.5 E4*.5 D#4*.5 E4*.5 C#4*.5 | B3*.5 C#4*.5 D#4*.5 F#4*.5 E4 -"
+[tune.parts.Z]
+band = "E"
+play = "-*4"

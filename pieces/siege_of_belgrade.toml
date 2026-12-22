@@ -1,0 +1,48 @@
+[[tune]]
+id = "siege_of_belgrade"
+title = "Siege of Belgrade"
+genre = "folk"
+level = 3
+bpm = 84
+beats = 4
+source = "Aird's Airs (1778-1801)"
+form = "A:soft B:soft C:soft D:groove E:groove F:groove G:groove H:groove I:groove J:full K:full L:full Z:end"
+[tune.parts.A]
+band = "C | C | Dm | F"
+play = "C4 E3*.5 F3*.5 G3*.5 E3*.5 G3*.5 E3*.5 | C4 E3*.5 F3*.5 G3*.5 E3*.5 G3*.5 E3*.5 | A3*.5 G3*.5 F3*.5 E3*.5 D3 D4*.5 E4*.5 | F4*.5 E4*.5 D4*.5 C4*.5 C4*.5 B3*.5 A3*.5 G3*.5"
+[tune.parts.B]
+band = "C | C | Dm | C"
+play = "C4 E3*.5 F3*.5 G3*.5 E3*.5 G3*.5 E3*.5 | C4 E3*.5 F3*.5 G3*.5 E3*.5 G3*.5 E3*.5 | A3*.5 G3*.5 F3*.5 E3*.5 D3*1.5 F4*.5 | E4*.5 D4*.5 C4*.5 B3*.5 C4 C4"
+[tune.parts.C]
+band = "C | C | Dm | F"
+play = "E3*.5 F3*.5 G3*.5 E3*.5 G3*.5 E3*.5 C4 | E3*.5 F3*.5 G3*.5 E3*.5 G3*.5 E3*.5 A3*.5 G3*.5 | F3*.5 E3*.5 D3 D4*.5 E4*.5 F4*.5 E4*.5 | D4*.5 C4*.5 C4*.5 B3*.5 A3*.5 G3*.5 C4"
+[tune.parts.D]
+band = "C | C | Dm | C"
+play = "E3*.5 F3*.5 G3*.5 E3*.5 G3*.5 E3*.5 C4 | E3*.5 F3*.5 G3*.5 E3*.5 G3*.5 E3*.5 A3*.5 G3*.5 | F3*.5 E3*.5 D3*1.5 F4*.5 E4*.5 D4*.5 | C4*.5 B3*.5 C4 E4 C4*.5 E4*.5"
+[tune.parts.E]
+band = "C | C | C | C"
+play = "C4*.5 E4*.5 C4*.5 E4*.5 D4 B3*.5 D4*.5 | B3*.5 D4*.5 B3*.5 D4*.5 E4*.5 C4*.5 E4*.5 C4*.5 | E4 C4*.5 E4*.5 D4*.5 C4*.5 B3*.5 A3*.5 | G3 A3*.5 B3*.5 C4*.5 A3*.5 C4*.5 A3*.5"
+[tune.parts.F]
+band = "G | G | G | C"
+play = "B3*.5 G3*.5 B3*.5 G3*.5 C4*.5 A3*.5 C4*.5 A3*.5 | B3*.5 G3*.5 B3*.5 G3*.5 C4*.5 E4*.5 D4*.5 C4*.5 | B3*.5 A3*.5 G3*.5 F3*.5 G3 G3 | G3*2 C4 E3*.5 F3*.5"
+[tune.parts.G]
+band = "C | C | Dm | C"
+play = "G3*.5 E3*.5 G3*.5 E3*.5 C4 E3*.5 F3*.5 | G3*.5 E3*.5 G3*.5 E3*.5 A3*.5 G3*.5 F3*.5 E3*.5 | D3 D4*.5 E4*.5 F4*.5 E4*.5 D4*.5 C4*.5 | C4*.5 B3*.5 A3*.5 G3*.5 C4 E3*.5 F3*.5"
+[tune.parts.H]
+band = "C | C | G | C"
+play = "G3*.5 E3*.5 G3*.5 E3*.5 C4 E3*.5 F3*.5 | G3*.5 E3*.5 G3*.5 E3*.5 A3*.5 G3*.5 F3*.5 E3*.5 | D3*1.5 F4*.5 E4*.5 D4*.5 C4*.5 B3*.5 | C4 C4 E3*.5 F3*.5 G3*.5 E3*.5"
+[tune.parts.I]
+band = "C | C | C | C"
+play = "G3*.5 E3*.5 C4 E3*.5 F3*.5 G3*.5 E3*.5 | G3*.5 E3*.5 A3*.5 G3*.5 F3*.5 E3*.5 D3 | D4*.5 E4*.5 F4*.5 E4*.5 D4*.5 C4*.5 C4*.5 B3*.5 | A3*.5 G3*.5 C4 E3*.5 F3*.5 G3*.5 E3*.5"
+[tune.parts.J]
+band = "C | C | C | C"
+play = "G3*.5 E3*.5 C4 E3*.5 F3*.5 G3*.5 E3*.5 | G3*.5 E3*.5 A3*.5 G3*.5 F3*.5 E3*.5 D3 | _*.5 F4*.5 E4*.5 D4*.5 C4*.5 B3*.5 C4 | E4 C4*.5 E4*.5 C4*.5 E4*.5 C4*.5 E4*.5"
+[tune.parts.K]
+band = "G | C | G | C"
+play = "D4 B3*.5 D4*.5 B3*.5 D4*.5 B3*.5 D4*.5 | E4*.5 C4*.5 E4*.5 C4*.5 E4 C4*.5 E4*.5 | D4*.5 C4*.5 B3*.5 A3*.5 G3 A3*.5 B3*.5 | C4*.5 A3*.5 C4*.5 A3*.5 B3*.5 G3*.5 B3*.5 G3*.5"
+[tune.parts.L]
+band = "C | C | C"
+play = "C4*.5 A3*.5 C4*.5 A3*.5 B3*.5 G3*.5 B3*.5 G3*.5 | C4*.5 E4*.5 D4*.5 C4*.5 B3*.5 A3*.5 G3*.5 F3*.5 | G3 G3 G3*2"
+[tune.parts.Z]
+band = "C"
+play = "-*4"

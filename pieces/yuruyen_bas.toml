@@ -1,0 +1,22 @@
+# From the 6th string to the 1st; x is not played.
+[chords]
+Am7 = "x 0 2 0 1 0"
+
+[[tune]]
+id = "yuruyen_bas"
+title = "Yürüyen Bas"
+by = "Gitar Öğretmeni"
+genre = "jazz"
+level = 3
+bpm = 112
+beats = 4
+form = "A:soft A:groove B:groove A:groove B:groove Z:end"
+[tune.parts.A]
+band = "Am7 | Dm7 | G7 | Cmaj7"
+play = "A2 C3 E3 D#3 | D3 F3 A3 G#2 | G2 B2 D3 C#3 | C3 E3 G3 G#3"
+[tune.parts.B]
+band = "F | Dm7 | E7 | Am7"
+play = "F2 A2 C3 C#3 | D3 F3 A3 F3 | E3 D3 B2 G#2 | A2 B2 C3 E3"
+[tune.parts.Z]
+band = "Am7"
+play = "Am7*4"

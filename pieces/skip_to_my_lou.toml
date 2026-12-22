@@ -1,0 +1,17 @@
+[[tune]]
+id = "skip_to_my_lou"
+title = "Skip to My Lou"
+genre = "children"
+level = 1
+bpm = 96
+beats = 4
+form = "A:soft B:groove A:groove B:groove Z:end"
+[tune.parts.A]
+band = "G | G | D | Am"
+play = "B3 B3 G3 G3 | B3 B3 D4*2 | A3 A3 F#3 F#3 | A3 A3 C4*2"
+[tune.parts.B]
+band = "G | G | D | G"
+play = "B3 B3 G3 G3 | B3 B3 D4*2 | A3 B3*.5 A3*.5 G3 F#3 | G3*2 G3*2"
+[tune.parts.Z]
+band = "G"
+play = "-*4"

@@ -1,0 +1,57 @@
+name: Parça gönder / Send a piece
+description: Kendi besteni ya da telifsiz bir ezgiyi kataloğa gönder / Send your own music or a public domain melody
+title: "Parça: "
+labels: [parça]
+body:
+  - type: input
+    id: title
+    attributes:
+      label: Parçanın adı / Title
+    validations:
+      required: true
+  - type: input
+    id: composer
+    attributes:
+      label: Besteci / Composer
+      description: Halk ezgisiyse boş bırak / Leave empty for a folk song
+  - type: input
+    id: by
+    attributes:
+      label: Katalogda görünecek adın / Your name in the catalogue
+      description: Herkes görür. Takma ad da olur / Everybody sees it; a nickname is fine
+  - type: dropdown
+    id: genre
+    attributes:
+      label: Tür / Genre
+      options: [rock, metal, blues, jazz, funk, pop, country, folk, classical, children, holiday]
+    validations:
+      required: true
+  - type: dropdown
+    id: level
+    attributes:
+      label: Zorluk / Level
+      options: ["1 (kolay / easy)", "2 (orta / medium)", "3 (zor / hard)"]
+    validations:
+      required: true
+  - type: textarea
+    id: piece
+    attributes:
+      label: Parça / Piece
+      description: Uygulamada "Kataloğa gönder" dediysen TAB kopyalandı, buraya yapıştır / If you pressed "Send to catalogue" in the app, paste here
+      render: toml
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Kaynak / Source
+      description: Ezgi başkasınınsa hangi eski kitaptan ya da kayıttan / For a melody by somebody else, the old book it is from
+  - type: checkboxes
+    id: rights
+    attributes:
+      label: Haklar / Rights
+      options:
+        - label: Bu parça benim bestem ya da ezgisi telifsiz; düzenlemesi benim. / I wrote this piece, or its melody is in the public domain and the arrangement is mine.
+          required: true
+        - label: Parçanın katalogda CC BY 4.0 ile yayımlanmasını, ücretli uygulamalarda da kullanılmasını kabul ediyorum. / I agree to publish it under CC BY 4.0, also for use in paid apps.
+          required: true

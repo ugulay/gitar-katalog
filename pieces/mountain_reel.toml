@@ -1,0 +1,30 @@
+[[tune]]
+id = "mountain_reel"
+title = "Mountain Reel"
+genre = "folk"
+level = 3
+bpm = 88
+beats = 4
+source = "Ryan's Mammoth Collection (1883)"
+form = "A:soft B:soft C:groove B:groove D:groove E:groove D:full F:full Z:end"
+[tune.parts.A]
+band = "C | G | F | G"
+play = "C3 G3*.5 F3*.5 D3*.5 F3*.5 G3*.5 A3*.5 | A#3 F3*.5 B3*.5 D3*.5 B3*.5 F3*.5 B3*.5 | C3 G3*.5 F3*.5 D3*.5 F3*.5 G3*.5 A3*.5 | A#3 B3*.5 A3*.5 B3*.5 G3*.5 F3*.5 D3*.5"
+[tune.parts.B]
+band = "F | G | F | F"
+play = "C3 G3*.5 F3*.5 D3*.5 F3*.5 G3*.5 A3*.5 | A#3 F3*.5 B3*.5 D3*.5 B3*.5 F3*.5 B3*.5 | C3*.5 A3*.5 G3*.5 F3*.5 D3*.5 F3*.5 G3*.5 A3*.5 | B3*.5 F3*.5 D3*.5 F3*.5 E3*.5 C3*.5 C3"
+[tune.parts.C]
+band = "F | G | F | G"
+play = "C3 G3*.5 F3*.5 D3*.5 F3*.5 G3*.5 A3*.5 | A#3 F3*.5 B3*.5 D3*.5 B3*.5 F3*.5 B3*.5 | C3 G3*.5 F3*.5 D3*.5 F3*.5 G3*.5 A3*.5 | A#3 B3*.5 A3*.5 B3*.5 G3*.5 F3*.5 D3*.5"
+[tune.parts.D]
+band = "C | G | C | F"
+play = "C4 G3*.5 C4*.5 E3*.5 C4*.5 D3*.5 A3*.5 | A#3 F3*.5 B3*.5 D3*.5 A#3*.5 E3*.5 B3*.5 | C4 G3*.5 C4*.5 E3*.5 C4*.5 D3*.5 A3*.5 | A#3*.5 F3*.5 D3*.5 F3*.5 E3*.5 C3*.5 C3*.5 B3*.5"
+[tune.parts.E]
+band = "C | G | C | G"
+play = "C4 G3*.5 C4*.5 C3*.5 C4*.5 D3*.5 A3*.5 | A#3 F3*.5 B3*.5 D3*.5 B3*.5 G3*.5 B3*.5 | C4*.5 B3*.5 G3*.5 A3*.5 A#3*.5 C4*.5 D4*.5 C4*.5 | B3*.5 G3*.5 F3*.5 D3*.5 D3*.5 C3*.5 C3*.5 C4*.5"
+[tune.parts.F]
+band = "C | G | C | C"
+play = "C4 G3*.5 C4*.5 C3*.5 C4*.5 D3*.5 A3*.5 | A#3 F3*.5 B3*.5 D3*.5 B3*.5 G3*.5 B3*.5 | C4*.5 B3*.5 G3*.5 A3*.5 A#3*.5 C4*.5 D4*.5 C4*.5 | B3*.5 G3*.5 F3*.5 D3*.5 D3*.5 C3*.5 C3*.5 C4*.5"
+[tune.parts.Z]
+band = "C"
+play = "-*4"

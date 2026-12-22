@@ -1,0 +1,23 @@
+[[tune]]
+id = "sakura"
+title = "Sakura"
+genre = "folk"
+level = 2
+bpm = 92
+beats = 4
+form = "A:soft B:groove C:groove D:full Z:end"
+[tune.parts.A]
+band = "Em | Em | Em | Am"
+play = "E4 E4 F#4*2 | E4 E4 F#4*2 | E4 F#4 G4 F#4 | E4 F#4*.5 E4*.5 C4*2"
+[tune.parts.B]
+band = "Em | B | Em | Am"
+play = "B3 G3 B3 C4 | B3 B3*.5 G3*.5 F#3*2 | E4 F#4 G4 F#4 | E4 F#4*.5 E4*.5 C4*2"
+[tune.parts.C]
+band = "Em | B | Em | Em"
+play = "B3 G3 B3 C4 | B3 B3*.5 G3*.5 F#3*2 | E4 E4 F#4*2 | E4 E4 F#4*2"
+[tune.parts.D]
+band = "Am | Em"
+play = "B3 C4 F#4*.5 E4*.5 C4 | B3*4"
+[tune.parts.Z]
+band = "Em"
+play = "-*4"

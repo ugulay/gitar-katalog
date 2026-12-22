@@ -1,0 +1,18 @@
+[[tune]]
+id = "ciftlik_yolu"
+title = "Çiftlik Yolu"
+by = "Gitar Öğretmeni"
+genre = "country"
+level = 1
+bpm = 96
+beats = 4
+form = "A:soft B:soft A:groove B:groove A:full Z:end"
+[tune.parts.A]
+band = "D | G | A | D"
+play = "D4 A3 F#3 A3 | B3 D4 B3 G3 | A3 C#4 E4 C#4 | D4*4"
+[tune.parts.B]
+band = "G | D | A | D"
+play = "G3 B3 D4*2 | A3 F#3 D3*2 | E3 A3 C#4 A3 | D4*4"
+[tune.parts.Z]
+band = "D"
+play = "-*4"

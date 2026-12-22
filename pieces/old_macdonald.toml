@@ -1,0 +1,20 @@
+[[tune]]
+id = "old_macdonald"
+title = "Ali Baba'nın Çiftliği"
+genre = "children"
+composer = ""
+level = 1
+bpm = 100
+beats = 4
+form = "A:soft A:groove B:soft A:full Z:end"
+[tune.parts.A]
+band = "G | C G | G D | G"
+play = "G3 G3 G3 D3 | E3 E3 D3*2 | B3 B3 A3 A3 | G3*4"
+[tune.parts.B]
+band = "G | G | G | G"
+play = """
+G3 G3 G3 D3 | G3 G3 G3*2 | G3*.5 G3*.5 G3 G3*.5 G3*.5 G3
+| G3*.5 G3*.5 G3*.5 G3*.5 G3 G3"""
+[tune.parts.Z]
+band = "G"
+play = "-*4"

@@ -1,0 +1,27 @@
+[[tune]]
+id = "vivaldi_spring"
+title = "Spring"
+composer = "Vivaldi"
+genre = "classical"
+level = 2
+bpm = 92
+beats = 4
+form = "A:soft B:soft C:groove D:groove E:full Z:end"
+[tune.parts.A]
+band = "G | G | G | G"
+play = "-*3 G3 | B3 B3 B3 A3*.5 G3*.5 | D4*3 D4*.5 C4*.5 | B3 B3 B3 A3*.5 G3*.5"
+[tune.parts.B]
+band = "G | G | D | G"
+play = "D4*3 D4*.5 C4*.5 | B3 C4*.5 D4*.5 C4 B3 | A3 F#3 D3 G3 | B3 B3 B3 A3*.5 G3*.5"
+[tune.parts.C]
+band = "G | G | D | G"
+play = "D4*3 D4*.5 C4*.5 | B3 C4*.5 D4*.5 C4 B3 | A3*2 - G3 | D4 C4*.5 B3*.5 C4 D4"
+[tune.parts.D]
+band = "G | G | G | Am"
+play = "E4 D4*2 G3 | D4 C4*.5 B3*.5 C4 D4 | E4 D4*2 G3 | E4 D4 C4 B3*.5 A3*.5"
+[tune.parts.E]
+band = "G | G"
+play = "G3 A3*2 G3 | G3*3 -"
+[tune.parts.Z]
+band = "G"
+play = "-*4"

@@ -1,0 +1,26 @@
+[[tune]]
+id = "birthday"
+title = "İyi ki Doğdun"
+genre = "children"
+composer = "Mildred J. Hill"
+level = 1
+bpm = 96
+beats = 3
+form = "P:soft A:soft T:soft A:full E:full Z:end"
+[tune.parts.P]
+band = "G"
+play = "-*2 D3*.5 D3*.5"
+[tune.parts.A]
+band = "G | D | D | G | G | C | G G D"
+play = """
+E3 D3 G3 | F#3*2 D3*.5 D3*.5 | E3 D3 A3 | G3*2 D3*.5 D3*.5 | D4 B3 G3
+| F#3 E3 C4*.5 C4*.5 | B3 G3 A3"""
+[tune.parts.T]
+band = "G"
+play = "G3*2 D3*.5 D3*.5"
+[tune.parts.E]
+band = "G"
+play = "G3*3"
+[tune.parts.Z]
+band = "G"
+play = "-*3"

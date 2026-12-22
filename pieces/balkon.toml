@@ -1,0 +1,24 @@
+# From the 6th string to the 1st; x is not played.
+[chords]
+G = "3 2 0 0 0 3"
+D = "x x 0 2 3 2"
+A = "x 0 2 2 2 0"
+
+[[tune]]
+id = "balkon"
+title = "Balkon"
+by = "Gitar Öğretmeni"
+genre = "pop"
+level = 2
+bpm = 104
+beats = 4
+form = "A:soft B:groove A:groove B:full A:full Z:end"
+[tune.parts.A]
+band = "D | A | G | A"
+play = "D D D D | A A A A | G G G G | A A A A"
+[tune.parts.B]
+band = "D | A | G | D"
+play = "F#4 E4 D4 A3 | E4 C#4 A3*2 | B3 D4 G4 D4 | F#4 E4 D4*2"
+[tune.parts.Z]
+band = "D"
+play = "D*4"

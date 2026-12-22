@@ -1,0 +1,30 @@
+[[tune]]
+id = "to_the_weaver_gin_ye_go"
+title = "To the Weaver Gin Ye Go"
+genre = "folk"
+level = 2
+bpm = 92
+beats = 4
+source = "Aird's Airs (1778-1801)"
+form = "A:soft B:soft C:soft D:groove E:groove B:groove C:groove D:full F:full Z:end"
+[tune.parts.A]
+band = "C | C | C | C"
+play = "-*3 C4*.5 A3*.5 | G3 E3*2 D3*.5 C3*.5 | E3 D3*2 C4*.5 A3*.5 | G3 E3 E3*1.5 D3*.5"
+[tune.parts.B]
+band = "Am | C | G | C"
+play = "E3*3 C4*.5 A3*.5 | G3 E3*2 D3*.5 C3*.5 | E3 D3*2.5 E3*.5 | G3*.5 E3*1.5 E3*1.5 D3*.5"
+[tune.parts.C]
+band = "C | G | G | G"
+play = "E3*3 D3 | G3*1.5 A3*.5 B3 C4 | D4*1.5 E4*.5 D4 D3 | G3 A3 B3 C4"
+[tune.parts.D]
+band = "G | F | F | C"
+play = "D4*3 E4*.5 D4*.5 | C4 A3 B3 A3*.5 G3*.5 | A3*1.5 B3*.5 C4 D4 | E4 E3 E3*.5 F3*.5 E3*.5 D3*.5"
+[tune.parts.E]
+band = "Am | C | C | C"
+play = "E3*3 C4*.5 A3*.5 | G3 E3*2 D3*.5 C3*.5 | E3 D3*2 C4*.5 A3*.5 | G3 E3 E3*1.5 D3*.5"
+[tune.parts.F]
+band = "C"
+play = "E3*3 -"
+[tune.parts.Z]
+band = "C"
+play = "-*4"

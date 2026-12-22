@@ -1,0 +1,33 @@
+[[tune]]
+id = "donald_of_dundee"
+title = "Donald of Dundee"
+genre = "folk"
+level = 2
+bpm = 92
+beats = 4
+source = "Aird's Airs (1778-1801)"
+form = "A:soft B:soft C:groove D:groove E:groove F:full G:full Z:end"
+[tune.parts.A]
+band = "C | Am | C | C"
+play = "-*3 C4*.5 D4*.5 | E4 C4 C4 A3 | G3 E3 E3 C3 | E3*.5 F3*.5 G3*.5 A3*.5 G3 C4"
+[tune.parts.B]
+band = "G | Am | C | G"
+play = "D4*3 C4*.5 D4*.5 | E4 C4 C4 A3 | G3 E3 E3 C3 | G3 C4 D4*1.5 E4*.5"
+[tune.parts.C]
+band = "C | C | G | C"
+play = "C4*3 C4*.5 D4*.5 | E4 E4 E4*1.5 F4*.5 | D4 D4 D4*1.5 E4*.5 | C4 C4 C4*1.5 D4*.5"
+[tune.parts.D]
+band = "C | F | Am | Am"
+play = "B3 G#3 E3 E3 | A3*1.5 B3*.5 C4 D4 | E4 C4 A3 F4 | E4 A3 B3 G#3"
+[tune.parts.E]
+band = "C | C | F | C"
+play = "B3 C4*1.5 D4*.5 C4 | E4 F4 E4 D4 | C4 C4 A3 A3*.5 B3*.5 | C4*.5 A3*.5 G3 E3 E3"
+[tune.parts.F]
+band = "C | C | F | C"
+play = "G3 C4*1.5 D4*.5 C4 | E4 F4 E4 D4 | C4 C4 A3 B3 | G3 C4*3"
+[tune.parts.G]
+band = "G | C | G | C"
+play = "E4 D4 B3 B3 | G3 C4*.5 D4*.5 E4*.5 F4*.5 E4 | D4 A3 B3 G3 | C4*3 -"
+[tune.parts.Z]
+band = "C"
+play = "-*4"

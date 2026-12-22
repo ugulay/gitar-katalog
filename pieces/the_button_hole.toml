@@ -1,0 +1,30 @@
+[[tune]]
+id = "the_button_hole"
+title = "The Button Hole"
+genre = "folk"
+level = 2
+bpm = 92
+beats = 4
+source = "Aird's Airs (1778-1801)"
+form = "A:soft B:soft C:soft D:groove E:groove B:groove C:groove D:full F:full Z:end"
+[tune.parts.A]
+band = "C | G | C | Dm"
+play = "-*3 B3*.5 C4*.5 | D4 D3 D3 G3 | E3 C3 C3 B3*.5 C4*.5 | D4 D3 D3 E3*.5 F3*.5"
+[tune.parts.B]
+band = "C | G | G | G"
+play = "G3*.5 F3*.5 E3*.5 D3*.5 C3 B3*.5 C4*.5 | D4 D3 D4 D3 | D4 D3 D3 B3*.5 C4*.5 | D4*.5 C4*.5 B3*.5 A3*.5 G3*.5 A3*.5 G3*.5 F3*.5"
+[tune.parts.C]
+band = "C | C | Dm | C"
+play = "E3 C3 C3 E3*.5 F3*.5 | G3*.5 F3*.5 G3*.5 A#3*.5 A3 G3 | F3 D3 D3 F3 | C3*.5 E3*.5 G3 C4 G3"
+[tune.parts.D]
+band = "C | C | Dm | G"
+play = "E3 C3 C3 E3*.5 F3*.5 | G3*.5 F#3*.5 G3*.5 A#3*.5 A3 G3 | F3 D3 D3 B3*.5 C4*.5 | D4*.5 C4*.5 B3*.5 A3*.5 G3*.5 A3*.5 G3*.5 F3*.5"
+[tune.parts.E]
+band = "C | G | C | Dm"
+play = "E3 C3 C3 B3*.5 C4*.5 | D4 D3 D3 G3 | E3 C3 C3 B3*.5 C4*.5 | D4 D3 D3 E3*.5 F3*.5"
+[tune.parts.F]
+band = "C"
+play = "E3 C3 C3 -"
+[tune.parts.Z]
+band = "C"
+play = "-*4"

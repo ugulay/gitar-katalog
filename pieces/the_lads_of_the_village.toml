@@ -1,0 +1,24 @@
+[[tune]]
+id = "the_lads_of_the_village"
+title = "The Lads of the Village"
+genre = "folk"
+level = 2
+bpm = 92
+beats = 4
+source = "Aird's Airs (1778-1801)"
+form = "A:soft B:soft A:soft B:groove C:groove D:groove A:groove B:groove A:groove B:full C:full D:full Z:end"
+[tune.parts.A]
+band = "G | C | D | D"
+play = "G3*2 G4*1.5 D4*.5 | E4 C4 B3 G3 | A4*1.5 C4*.5 B3 G3 | F#3 A3 F#3 D3"
+[tune.parts.B]
+band = "G | C | Am | G"
+play = "G3*2 G4 D4 | E4 C4 B3 G3 | A3*1.5 C4*.5 B3 G3 | D3*.5 G3*.5 F#3*.5 A3*.5 G3*2"
+[tune.parts.C]
+band = "G | C | C | D"
+play = "G4*1.5 F#4*.5 G4 D4 | E4 C4 B3 G3 | G4*1.5 F#4*.5 G4 E4 | A4*1.5 G4*.5 F#4 D4"
+[tune.parts.D]
+band = "G | C | Am | G"
+play = "G4*1.5 F#4*.5 G4 D4 | E4 C4 B3 G3 | A3*1.5 C4*.5 B3 G3 | D3*.5 G3*.5 F#3*.5 A3*.5 G3*2"
+[tune.parts.Z]
+band = "G"
+play = "-*4"

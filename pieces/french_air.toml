@@ -1,0 +1,33 @@
+[[tune]]
+id = "french_air"
+title = "French Air"
+genre = "folk"
+level = 3
+bpm = 84
+beats = 4
+source = "Aird's Airs (1778-1801)"
+form = "A:soft B:soft C:groove D:groove E:groove E:groove F:full G:full Z:end"
+[tune.parts.A]
+band = "C | G | F | F"
+play = "-*2 C4 E4 | D4*.5 C4*.5 B3*.5 C4*.5 D4*.5 E4*.5 F4*.5 D4*.5 | C4*.5 B3*.5 A3*.5 G3*.5 C4*.5 B3*.5 C4*.5 A#3*.5 | A3 F4*.5 D4*.5 C4 B3"
+[tune.parts.B]
+band = "C | G | F | F"
+play = "C4*2 C4 E4 | D4*.5 C4*.5 B3*.5 C4*.5 D4*.5 E4*.5 F4*.5 D4*.5 | C4*.5 B3*.5 A3*.5 G3*.5 C4*.5 B3*.5 C4*.5 A#3*.5 | A3 F4*.5 D4*.5 C4 B3"
+[tune.parts.C]
+band = "C | G | G | G"
+play = "C4*3 D4 | D4 B3*.5 D4*.5 D4*.5 C4*.5 B3*.5 A3*.5 | B3*.5 C4*.5 D4 - E4 | D4 B3*.5 D4*.5 D4*.5 C4*.5 B3*.5 A3*.5"
+[tune.parts.D]
+band = "C | G | F | F"
+play = "-*.5 G3*.5 A3*.5 B3*.5 C4*2 | D4*.5 E4*.5 F4*.5 D4*.5 C4*.5 B3*.5 A3*.5 G3*.5 | C4*.5 B3*.5 C4*.5 A#3*.5 A3 F4*.5 D4*.5 | C4 B3 C4*2"
+[tune.parts.E]
+band = "C | G | F | F"
+play = "_ C4 E4 D4*.5 C4*.5 | B3*.5 C4*.5 D4*.5 E4*.5 F4*.5 D4*.5 C4*.5 B3*.5 | A3*.5 G3*.5 C4*.5 B3*.5 C4*.5 A#3*.5 A3 | F4*.5 D4*.5 C4 B3 C4"
+[tune.parts.F]
+band = "C | G | G | G"
+play = "_*2 D4 D4 | B3*.5 D4*.5 D4*.5 C4*.5 B3*.5 A3*.5 B3*.5 C4*.5 | D4 - E4 D4 | B3*.5 D4*.5 D4*.5 C4*.5 B3*.5 A3*.5 -*.5 G3*.5"
+[tune.parts.G]
+band = "Am | F | F | C"
+play = "A3*.5 B3*.5 C4*2 D4*.5 E4*.5 | F4*.5 D4*.5 C4*.5 B3*.5 A3*.5 G3*.5 C4*.5 B3*.5 | C4*.5 A#3*.5 A3 F4*.5 D4*.5 C4 | B3 C4*3"
+[tune.parts.Z]
+band = "C"
+play = "-*4"

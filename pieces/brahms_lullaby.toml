@@ -1,0 +1,28 @@
+[[tune]]
+id = "brahms_lullaby"
+title = "Ninni"
+genre = "classical"
+composer = "Brahms"
+level = 2
+bpm = 76
+beats = 3
+form = "P:soft A:soft T:soft A:groove E:groove Z:end"
+[tune.parts.P]
+band = "G"
+play = "-*2 B3*.5 B3*.5"
+[tune.parts.A]
+band = "G | G | G | G G D | D | D | D | G | C | G | D | G | C | G | D"
+play = """
+D4*1.5 B3*.5 B3 | D4*2 B3*.5 D4*.5 | G4 F#4*1.5 E4*.5 | E4 D4 A3*.5 B3*.5
+| C4 A3 A3*.5 B3*.5 | C4*2 A3*.5 C4*.5 | F#4*.5 E4*.5 D4 F#4 | G4*2 G3*.5 G3*.5
+| G4*2 E4*.5 C4*.5 | D4*2 B3*.5 G3*.5 | C4 D4 E4 | D4*2 G3*.5 G3*.5
+| G4*2 E4*.5 C4*.5 | D4*2 B3*.5 G3*.5 | C4 B3 A3"""
+[tune.parts.T]
+band = "G"
+play = "G3*2 B3*.5 B3*.5"
+[tune.parts.E]
+band = "G"
+play = "G3*3"
+[tune.parts.Z]
+band = "G"
+play = "-*3"

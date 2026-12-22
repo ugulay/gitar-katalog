@@ -1,0 +1,27 @@
+[[tune]]
+id = "joseph_est_bien_marie"
+title = "Joseph est Bien Marie"
+genre = "folk"
+level = 2
+bpm = 92
+beats = 4
+source = "Aird's Airs (1778-1801)"
+form = "A:soft B:soft C:soft D:groove B:groove B:groove C:groove D:full E:full Z:end"
+[tune.parts.A]
+band = "Am | E | Am | E"
+play = "-*2 E3 A3 | G#3 E3 A3 B3 | C4*2 D4 C4 | B3 A3 B3 G#3"
+[tune.parts.B]
+band = "Am | E | Am | E"
+play = "A3*2 E3 A3 | G#3 E3 A3 B3 | C4*2 D4 C4 | B3 A3 B3 G#3"
+[tune.parts.C]
+band = "Am | Am | E | Am"
+play = "A3*2 E4 E4*.5 D4*.5 | C4 E4 D4 C4 | B3 A3 E4 E4*.5 D4*.5 | C4 E4 D4 C4"
+[tune.parts.D]
+band = "Am | E | Am | E"
+play = "C4 B3 E3 A3 | G#3 E3 A3 B3 | C4*2 D4 C4 | B3 A3 C4*.5 B3*.5 A3*.5 G#3*.5"
+[tune.parts.E]
+band = "Am"
+play = "A3*2 -*2"
+[tune.parts.Z]
+band = "Am"
+play = "-*4"

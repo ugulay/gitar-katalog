@@ -1,0 +1,20 @@
+[[tune]]
+id = "hush_little_baby"
+title = "Hush, Little Baby"
+genre = "children"
+level = 2
+bpm = 92
+beats = 4
+form = "A:soft B:soft C:groove A:groove B:groove C:full Z:end"
+[tune.parts.A]
+band = "C | C | G | G"
+play = "-*3 G3 | E4 E4 E4*.5 F4*.5 E4 | D4*2 D4 G3 | D4 D4 D4*.5 E4*.5 D4"
+[tune.parts.B]
+band = "C | C | G | G"
+play = "C4*3 G3 | E4 E4 E4*.5 F4*.5 E4 | D4*2 D4 G3 | D4 D4 D4*.5 E4*.5 D4"
+[tune.parts.C]
+band = "C"
+play = "C4*3 -"
+[tune.parts.Z]
+band = "C"
+play = "-*4"

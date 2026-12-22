@@ -1,0 +1,20 @@
+[[tune]]
+id = "baa_baa"
+title = "Baa, Baa, Black Sheep"
+genre = "children"
+level = 2
+bpm = 92
+beats = 4
+form = "A:soft B:soft C:groove A:groove B:groove C:full Z:end"
+[tune.parts.A]
+band = "G | G | C | D"
+play = "G3 G3 D4 D4 | E4*.5 E4*.5 E4*.5 E4*.5 D4*2 | C4 C4 B3 B3 | A3 A3 G3*2"
+[tune.parts.B]
+band = "G | G | G | G"
+play = "D4 D4*.5 D4*.5 C4 C4 | B3 B3*.5 B3*.5 A3*2 | D4 D4*.5 D4*.5 C4 C4*.5 C4*.5 | B3 B3*.5 B3*.5 A3*2"
+[tune.parts.C]
+band = "G | G | C | G"
+play = "G3 G3 D4 D4 | E4*.5 E4*.5 E4*.5 E4*.5 D4*2 | C4 C4 B3 B3 | A3 A3 G3*2"
+[tune.parts.Z]
+band = "G"
+play = "-*4"

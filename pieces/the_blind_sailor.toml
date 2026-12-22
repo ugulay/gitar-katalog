@@ -1,0 +1,28 @@
+[[tune]]
+id = "the_blind_sailor"
+title = "The Blind Sailor"
+composer = "Dibdin"
+genre = "folk"
+level = 2
+bpm = 92
+beats = 4
+source = "Aird's Airs (1778-1801)"
+form = "A:soft B:soft C:groove D:groove E:full Z:end"
+[tune.parts.A]
+band = "G | G | G | Am"
+play = "-*3 B3 | B3 A3 D4*1.5 D4*.5 | B3*2 G3 G3 | A3 B3 C4 B3*.5 A3*.5"
+[tune.parts.B]
+band = "G | C | G | Am"
+play = "G3*2 F#3 D4 | E4 D4 G4 G4 | G4*2 B3*1.5 B3*.5 | E4*2 A3*1.5 G3*.5"
+[tune.parts.C]
+band = "D | G | G | D"
+play = "F#3*2 - B3 | B3 A3 D4*1.5 D4*.5 | B3*2 G3 G3 | A3 G3 A3 G3"
+[tune.parts.D]
+band = "C | D | G | D"
+play = "C4*2 C4*.5 B3*.5 A3*.5 G3*.5 | F#3 A3 D4 C4 | B3*.5 D4*.5 G4 A3*.5 G3*.5 F#3 | D4 D4 F#3 G3"
+[tune.parts.E]
+band = "G"
+play = "_ - -*2"
+[tune.parts.Z]
+band = "G"
+play = "-*4"

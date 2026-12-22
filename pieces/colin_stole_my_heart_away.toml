@@ -1,0 +1,42 @@
+[[tune]]
+id = "colin_stole_my_heart_away"
+title = "Colin Stole My Heart Away"
+genre = "folk"
+level = 1
+bpm = 96
+beats = 4
+source = "Aird's Airs (1778-1801)"
+form = "A:soft B:soft C:soft B:groove D:groove E:groove F:groove G:groove H:groove I:groove J:groove Z:end"
+[tune.parts.A]
+band = "G | G | G | C"
+play = "-*3 D3 | G3 A3 B3 C4 | D4*2 D4*2 | C4 B3 C4 C4"
+[tune.parts.B]
+band = "G | Am | G | D"
+play = "B3*2 - D4 | C4*2 A3*2 | B3*3 G3 | A3*2 F#3*2"
+[tune.parts.C]
+band = "G | G | G | C"
+play = "G3*3 D3 | G3 A3 B3 C4 | D4*2 D4*2 | C4 B3 C4 C4"
+[tune.parts.D]
+band = "G | G | C | D"
+play = "G3*3 D3 | D3*3 D3 | E3*2 E3*2 | F#3*2 F#3*2"
+[tune.parts.E]
+band = "G | D | G | C"
+play = "G3*2 - G3 | A3*2 - A3 | B3*3 B3 | C#4*2 C4*2"
+[tune.parts.F]
+band = "G | G | G | Am"
+play = "D4*2 - D4 | D4*2 B3*2 | B3*2 - D4 | C4*2 A3*2"
+[tune.parts.G]
+band = "D | D | D | C"
+play = "A3*2 - G3 | A3*2 G3*2 | F#3*2 G3*2 | C4*2 B3*2"
+[tune.parts.H]
+band = "D | G | G | Am"
+play = "A3*2 A3 D4 | D4*2 B3*2 | B3*2 - D4 | C4*2 A3*2"
+[tune.parts.I]
+band = "Am | G | D | G"
+play = "A3*2 - C4 | B3 A3 C4 B3 | A3*2 G3*2 | B3 A3 G3 F#3"
+[tune.parts.J]
+band = "G"
+play = "G3*3 -"
+[tune.parts.Z]
+band = "G"
+play = "-*4"

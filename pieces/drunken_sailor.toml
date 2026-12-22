@@ -1,0 +1,26 @@
+# From the 6th string to the 1st; x is not played.
+[chords]
+Dm = "x x 0 2 3 1"
+
+[[tune]]
+id = "drunken_sailor"
+title = "Sarhoş Denizci"
+genre = "folk"
+composer = ""
+level = 2
+bpm = 108
+beats = 4
+form = "A:soft B:groove A:full B:full Z:end"
+[tune.parts.A]
+band = "Dm | Dm | C | C | Dm | Dm | C | Dm"
+play = """
+A3 A3*.5 A3*.5 A3 A3*.5 A3*.5 | A3 D3 F3 A3 | G3 G3*.5 G3*.5 G3 G3*.5 G3*.5 | G3 C3 E3 G3
+| A3 A3*.5 A3*.5 A3 A3*.5 A3*.5 | A3 B3 C4 D4 | C4 A3 G3 E3 | D3*2 D3*2"""
+[tune.parts.B]
+band = "Dm | Dm | C | C | Dm | Dm | C | Dm"
+play = """
+A3*2 A3*1.5 A3*.5 | A3 D3 F3 A3 | G3*2 G3*1.5 G3*.5 | G3 C3 E3 G3
+| A3*2 A3*1.5 A3*.5 | A3 B3 C4 D4 | C4 A3 G3 E3 | D3*2 D3*2"""
+[tune.parts.Z]
+band = "Dm"
+play = "Dm*4"

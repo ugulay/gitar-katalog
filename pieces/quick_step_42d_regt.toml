@@ -1,0 +1,24 @@
+[[tune]]
+id = "quick_step_42d_regt"
+title = "42nd Regiment Quick Step"
+genre = "folk"
+level = 2
+bpm = 100
+beats = 4
+source = "Aird's Airs (1778-1801)"
+form = "A:soft B:soft A:groove B:groove C:groove D:full Z:end"
+[tune.parts.A]
+band = "G | G | G | D"
+play = "G3*2 B3*2 | G3 B3 B3 G4 | D4 B3 A3 G3 | A3 F#3 E3 D3"
+[tune.parts.B]
+band = "G | G | G | D"
+play = "G3*2 B3*2 | G3 B3 B3 G4 | D4 B3 A3 G3 | A3*2 G3*2"
+[tune.parts.C]
+band = "C | C | C | C"
+play = "G4 F#4 E4 D4 | E4 F#4 G4 A4 | G4 F#4 E4 D4 | E4*2 D4*2"
+[tune.parts.D]
+band = "C | C | G | G"
+play = "G4 F#4 E4 D4 | E4 F#4 G4 E4 | D4 B3 A3 G3 | A3*2 G3*2"
+[tune.parts.Z]
+band = "G"
+play = "-*4"

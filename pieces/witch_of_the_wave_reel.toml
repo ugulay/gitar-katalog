@@ -1,0 +1,30 @@
+[[tune]]
+id = "witch_of_the_wave_reel"
+title = "Witch of the Wave Reel"
+genre = "folk"
+level = 3
+bpm = 88
+beats = 4
+source = "Ryan's Mammoth Collection (1883)"
+form = "A:soft B:soft C:soft B:groove D:groove E:groove E:groove E:full F:full Z:end"
+[tune.parts.A]
+band = "C | C | F | C"
+play = "-*3 G2 | C3*.5 D3*.5 E3*.5 F3*.5 G3*.5 A3*.5 G3*.5 E3*.5 | F3*.5 G3*.5 A3*.5 B3*.5 C4*.5 D4*.5 C4*.5 A3*.5 | G3*.5 A3*.5 G3*.5 E3*.5 F3*.5 E3*.5 D3*.5 C3*.5"
+[tune.parts.B]
+band = "G | C | F | C"
+play = "B2*.5 C3*.5 D3*.5 C3*.5 B2*.5 G2*.5 A2*.5 B2*.5 | C3*.5 D3*.5 E3*.5 F3*.5 G3*.5 A3*.5 G3*.5 E3*.5 | F3*.5 G3*.5 A3*.5 B3*.5 C4*.5 B3*.5 C4*.5 D4*.5 | E4*.5 D4*.5 C4*.5 B3*.5 C4*.5 B3*.5 A3*.5 G3*.5"
+[tune.parts.C]
+band = "C | C | F | C"
+play = "F#3*.5 G3*.5 A3*.5 B3*.5 C4 G2 | C3*.5 D3*.5 E3*.5 F3*.5 G3*.5 A3*.5 G3*.5 E3*.5 | F3*.5 G3*.5 A3*.5 B3*.5 C4*.5 D4*.5 C4*.5 A3*.5 | G3*.5 A3*.5 G3*.5 E3*.5 F3*.5 E3*.5 D3*.5 C3*.5"
+[tune.parts.D]
+band = "F | G | G | G"
+play = "F#3*.5 G3*.5 A3*.5 B3*.5 C4 B3*.5 C4*.5 | D4*.5 B3*.5 G3*.5 B3*.5 C4*.5 B3*.5 A3*.5 G3*.5 | F#3*.5 D3*.5 E3*.5 F3*.5 G3*.5 A3*.5 B3*.5 C4*.5 | D4*.5 B3*.5 G3*.5 B3*.5 C4*.5 B3*.5 A3*.5 G3*.5"
+[tune.parts.E]
+band = "C | G | G | G"
+play = "F#3*.5 D3*.5 E3*.5 F3*.5 G3 B3*.5 C4*.5 | D4*.5 B3*.5 G3*.5 B3*.5 C4*.5 B3*.5 A3*.5 G3*.5 | F#3*.5 D3*.5 E3*.5 F3*.5 G3*.5 A3*.5 B3*.5 C4*.5 | D4*.5 B3*.5 G3*.5 B3*.5 C4*.5 B3*.5 A3*.5 G3*.5"
+[tune.parts.F]
+band = "C"
+play = "F#3*.5 D3*.5 E3*.5 F3*.5 G3 -"
+[tune.parts.Z]
+band = "C"
+play = "-*4"

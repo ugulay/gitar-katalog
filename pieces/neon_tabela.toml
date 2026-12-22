@@ -1,0 +1,18 @@
+[[tune]]
+id = "neon_tabela"
+title = "Neon Tabela"
+by = "Gitar Öğretmeni"
+genre = "funk"
+level = 1
+bpm = 88
+beats = 4
+form = "A:soft A:groove B:groove A:full Z:end"
+[tune.parts.A]
+band = "Am | Am | Dm | Am"
+play = "A2 - A2 C3 | D3 - C3 A2 | D3 - D3 F3 | E3 - C3 A2"
+[tune.parts.B]
+band = "Dm | Am | E | Am"
+play = "D3 F3 A3 - | A2 C3 E3 - | E3 D3 B2 - | A2*2 -*2"
+[tune.parts.Z]
+band = "Am"
+play = "-*4"

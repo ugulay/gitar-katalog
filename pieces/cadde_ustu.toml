@@ -1,0 +1,18 @@
+[[tune]]
+id = "cadde_ustu"
+title = "Cadde Üstü"
+by = "Gitar Öğretmeni"
+genre = "rock"
+level = 2
+bpm = 112
+beats = 4
+form = "A:soft A:groove B:groove A:full B:full Z:end"
+[tune.parts.A]
+band = "A | G | D | A"
+play = "5.0+4.2 5.0+4.2*.5 5.0+4.2*.5 5.0+4.2 5.0+4.2*.5 5.0+4.2*.5 | 6.3+5.5 6.3+5.5*.5 6.3+5.5*.5 6.3+5.5 6.3+5.5*.5 6.3+5.5*.5 | 4.0+3.2 4.0+3.2*.5 4.0+3.2*.5 4.0+3.2 4.0+3.2*.5 4.0+3.2*.5 | 5.0+4.2 5.0+4.2 5.0+4.2 5.0+4.2"
+[tune.parts.B]
+band = "Am | G | D | A"
+play = "A2 C3 D3 E3 | G3 E3 D3 C3 | D3 F#3 A3 F#3 | E3 C#3 A2*2"
+[tune.parts.Z]
+band = "A"
+play = "-*4"

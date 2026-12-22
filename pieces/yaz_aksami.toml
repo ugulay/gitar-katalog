@@ -1,0 +1,24 @@
+# From the 6th string to the 1st; x is not played.
+[chords]
+Am = "x 0 2 2 1 0"
+C = "x 3 2 0 1 0"
+G = "3 2 0 0 0 3"
+
+[[tune]]
+id = "yaz_aksami"
+title = "Yaz Akşamı"
+by = "Gitar Öğretmeni"
+genre = "pop"
+level = 2
+bpm = 100
+beats = 4
+form = "A:soft B:soft A:groove B:groove A:full Z:end"
+[tune.parts.A]
+band = "C | G | Am | F"
+play = "C*1.5 C*.5 C C | G*1.5 G*.5 G G | Am*1.5 Am*.5 Am Am | F3 A3 C4 A3"
+[tune.parts.B]
+band = "C | G | Am | G"
+play = "E4 D4 C4 G3 | D4 B3 G3*2 | C4 B3 A3 E3 | G3 A3 B3*2"
+[tune.parts.Z]
+band = "C"
+play = "C*4"

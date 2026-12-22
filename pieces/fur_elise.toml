@@ -1,0 +1,35 @@
+[[tune]]
+id = "fur_elise"
+title = "Für Elise"
+genre = "classical"
+composer = "Beethoven"
+level = 3
+bpm = 72
+beats = 3
+form = "P:soft A:soft T:soft A:soft E:soft B:groove A:groove F:groove Z:end"
+[tune.parts.P]
+band = "Am"
+play = "-*2 E4*.5 D#4*.5"
+[tune.parts.A]
+band = "Am | Am | E | Am | Am | Am | E"
+play = """
+E4*.5 D#4*.5 E4*.5 B3*.5 D4*.5 C4*.5 | A3*1.5 C3*.5 E3*.5 A3*.5 | B3*1.5 E3*.5 G#3*.5 B3*.5
+| C4*1.5 E3*.5 E4*.5 D#4*.5 | E4*.5 D#4*.5 E4*.5 B3*.5 D4*.5 C4*.5
+| A3*1.5 C3*.5 E3*.5 A3*.5 | B3*1.5 E3*.5 C4*.5 B3*.5"""
+[tune.parts.T]
+band = "Am"
+play = "A3*2 E4*.5 D#4*.5"
+[tune.parts.E]
+band = "Am"
+play = "A3*1.5 B3*.5 C4*.5 D4*.5"
+[tune.parts.B]
+band = "C | G | Am | E"
+play = """
+E4*1.5 G3*.5 F4*.5 E4*.5 | D4*1.5 F3*.5 E4*.5 D4*.5 | C4*1.5 E3*.5 D4*.5 C4*.5
+| B3*2 E4*.5 D#4*.5"""
+[tune.parts.F]
+band = "Am"
+play = "A3*3"
+[tune.parts.Z]
+band = "Am"
+play = "-*3"

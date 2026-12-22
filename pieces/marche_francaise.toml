@@ -1,0 +1,24 @@
+[[tune]]
+id = "marche_francaise"
+title = "Marche Française"
+genre = "folk"
+level = 3
+bpm = 84
+beats = 4
+source = "Aird's Airs (1778-1801)"
+form = "A:soft B:soft A:soft B:groove C:groove D:groove A:groove B:groove A:groove B:full C:full D:full Z:end"
+[tune.parts.A]
+band = "G | Am | G | G"
+play = "D4 B3 B3*.5 C4*.5 D4*.5 B3*.5 | C4 A3 A3*2 | B3 G3 G3*.5 A3*.5 B3*.5 C4*.5 | D4*.5 C4*.5 D4*.5 E4*.5 D4 G4"
+[tune.parts.B]
+band = "G | Am | G | G"
+play = "D4 B3 B3*.5 C4*.5 D4*.5 B3*.5 | C4 A3 A3*2 | B3*.5 G3*.5 C4*.5 A3*.5 G3 A3 | G3 G3*.5 G3*.5 G3*2"
+[tune.parts.C]
+band = "D | D | D | D"
+play = "D3 F#3*.5 G3*.5 A3 A3 | A3 A3 A3*2 | A3*.5 G3*.5 A3*.5 B3*.5 A3*.5 G3*.5 A3*.5 B3*.5 | A3*.5 G3*.5 A3*.5 B3*.5 A3*2"
+[tune.parts.D]
+band = "G | G | G | G"
+play = "G3 G3*.5 A3*.5 B3 B3 | B3 B3 B3*2 | B3*.5 A3*.5 B3*.5 C4*.5 B3*.5 A3*.5 B3*.5 C4*.5 | B3*.5 A3*.5 B3*.5 C4*.5 B3*2"
+[tune.parts.Z]
+band = "G"
+play = "-*4"

@@ -1,0 +1,21 @@
+# From the 6th string to the 1st; x is not played.
+[chords]
+Em = "0 2 2 0 0 0"
+
+[[tune]]
+id = "mountain_king"
+title = "Dağ Kralının Sarayında"
+genre = "classical"
+composer = "Grieg"
+level = 3
+bpm = 88
+beats = 4
+form = "A:soft A:soft A:groove A:full A:full Z:end"
+[tune.parts.A]
+band = "Em | F# F | Em | G"
+play = """
+E2*.5 F#2*.5 G2*.5 A2*.5 B2*.5 G2*.5 B2 | A#2*.5 F#2*.5 A#2 A2*.5 F2*.5 A2
+| E2*.5 F#2*.5 G2*.5 A2*.5 B2*.5 G2*.5 B2*.5 E3*.5 | D3*.5 B2*.5 G2*.5 B2*.5 D3*2"""
+[tune.parts.Z]
+band = "Em"
+play = "Em*4"

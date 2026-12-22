@@ -1,0 +1,26 @@
+[[tune]]
+id = "home_on_range"
+title = "Home on the Range"
+genre = "country"
+level = 2
+bpm = 92
+beats = 3
+form = "A:soft B:soft C:soft D:groove E:groove A:groove B:groove C:full D:full E:full Z:end"
+[tune.parts.A]
+band = "C | C | C | F"
+play = "-*2 G3 | G3 C4 D4 | E4*2 C4*.5 B3*.5 | A3 F4 F4"
+[tune.parts.B]
+band = "F | C | C | G"
+play = "F4*2 E4*.5 F4*.5 | G4 C4 C4 | C4 B3 C4 | D4*3"
+[tune.parts.C]
+band = "G | G | C | F"
+play = "_*2 G3 | G3 C4 D4 | E4*2 C4*.5 B3*.5 | A3 F4 F4"
+[tune.parts.D]
+band = "F | C | G | C"
+play = "F4*2 F4*.5 F4*.5 | E4*1.5 D4*.5 C4 | B3 C4 D4 | C4*3"
+[tune.parts.E]
+band = "C"
+play = "_*2 -"
+[tune.parts.Z]
+band = "C"
+play = "-*3"

@@ -1,0 +1,26 @@
+[[tune]]
+id = "she_ll_be"
+title = "She'll Be Coming Round the Mountain"
+genre = "country"
+level = 2
+bpm = 92
+beats = 4
+form = "A:soft B:soft C:groove D:groove E:full Z:end"
+[tune.parts.A]
+band = "C | C | C | C"
+play = "-*2 G3 A3 | C4 C4 C4 C4 | A3 G3 E3 G3 | C4*4"
+[tune.parts.B]
+band = "C | C | C | G"
+play = "_*2 C4 D4 | E4 E4 E4 E4 | G4 E4 D4 C4 | D4*4"
+[tune.parts.C]
+band = "G | C | C | F"
+play = "_*2 G4 F4 | E4 E4 E4 E4 | D4 C4 C4 C4 | A3 A3 A3 A3"
+[tune.parts.D]
+band = "G | C | C | C"
+play = "D4*2 C4 B3 | G3 G3 G3 G3 | E4 E4 D4 B3 | C4*4"
+[tune.parts.E]
+band = "C"
+play = "_*2 -*2"
+[tune.parts.Z]
+band = "C"
+play = "-*4"

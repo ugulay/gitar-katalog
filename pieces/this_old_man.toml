@@ -1,0 +1,17 @@
+[[tune]]
+id = "this_old_man"
+title = "This Old Man"
+genre = "children"
+level = 2
+bpm = 92
+beats = 4
+form = "A:soft B:groove A:groove B:full Z:end"
+[tune.parts.A]
+band = "G | G | C | Am"
+play = "D4 B3 D4*2 | D4 B3 D4*2 | E4 D4 C4 B3 | A3 B3 C4*2"
+[tune.parts.B]
+band = "G | G | D | G"
+play = "B3*.5 C4*.5 D4 G3 G3 | G3*.5 A3*.5 B3*.5 C4*.5 D4*2 | D4 A3 A3 C4 | B3 A3 G3*2"
+[tune.parts.Z]
+band = "G"
+play = "-*4"

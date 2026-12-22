@@ -1,0 +1,30 @@
+[[tune]]
+id = "napoleon_hornpipe"
+title = "Napoleon Hornpipe"
+genre = "folk"
+level = 3
+bpm = 80
+beats = 4
+source = "Ryan's Mammoth Collection (1883)"
+form = "A:soft B:soft C:soft B:groove D:groove E:groove D:groove E:full F:full Z:end"
+[tune.parts.A]
+band = "G | G | C | G"
+play = "-*3 D3 | G3 G4*.5 D4*.5 B3*.5 G3*.5 A3*.5 B3*.5 | C4*.5 B3*.5 A3*.5 G3*.5 F#3*.5 E3*.5 D3*.5 C3*.5 | B2*.5 D3*.5 G3*.5 D3*.5 C4*.5 B3*.5 A3*.5 G3*.5"
+[tune.parts.B]
+band = "D | G | C | G"
+play = "F#3*.5 G3*.5 A3*.5 B3*.5 A3 B3*.5 A3*.5 | G3 G4*.5 D4*.5 B3*.5 G3*.5 A3*.5 B3*.5 | C4*.5 B3*.5 A3*.5 G3*.5 F#3*.5 E3*.5 D3*.5 C3*.5 | B2*.5 D3*.5 G3*.5 B3*.5 A3*.5 C4*.5 A3*.5 F#3*.5"
+[tune.parts.C]
+band = "G | G | C | G"
+play = "G3 B3 G3 D3 | G3 G4*.5 D4*.5 B3*.5 G3*.5 A3*.5 B3*.5 | C4*.5 B3*.5 A3*.5 G3*.5 F#3*.5 E3*.5 D3*.5 C3*.5 | B2*.5 D3*.5 G3*.5 D3*.5 C4*.5 B3*.5 A3*.5 G3*.5"
+[tune.parts.D]
+band = "G | G | G | G"
+play = "G3 B3 G3 G3*.5 A3*.5 | B3*.5 G3*.5 F#3*.5 G3*.5 C4*.5 A3*.5 F#3*.5 A3*.5 | D4*.5 B3*.5 E4*.5 D4*.5 C4*.5 B3*.5 A3*.5 G3*.5 | F#3*.5 G3*.5 A3*.5 B3*.5 C4*.5 A3*.5 B3*.5 G3*.5"
+[tune.parts.E]
+band = "D | G | C | D"
+play = "F#3 D4 D3*.5 E3*.5 D3*.5 C3*.5 | B2*.5 D3*.5 G3*.5 B3*.5 D4*.5 B3*.5 G3*.5 D3*.5 | E3*.5 C3*.5 E3*.5 G3*.5 E4*.5 D4*.5 C4*.5 B3*.5 | A3*.5 G3*.5 F#3*.5 E4*.5 D4*.5 C4*.5 A3*.5 F#3*.5"
+[tune.parts.F]
+band = "G"
+play = "G3 B3 G3 -"
+[tune.parts.Z]
+band = "G"
+play = "-*4"

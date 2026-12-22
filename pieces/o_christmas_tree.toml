@@ -1,0 +1,23 @@
+[[tune]]
+id = "o_christmas_tree"
+title = "O Christmas Tree"
+genre = "holiday"
+level = 2
+bpm = 92
+beats = 3
+form = "A:soft B:soft C:groove D:groove A:groove B:groove C:full D:full Z:end"
+[tune.parts.A]
+band = "G | G | G | G"
+play = "-*2 D3 | G3*1.5 G3*.5 G3 | A3 B3*1.5 B3*.5 | B3*2 A3*.5 B3*.5"
+[tune.parts.B]
+band = "Am | G | G | G"
+play = "C4 F#3 A3 | G3*2 D4*.5 D4*.5 | D4*1.5 B3*.5 E4 | D4*1.5 C4*.5 C4*.5 C4*.5"
+[tune.parts.C]
+band = "Am | C | G | G"
+play = "C4*1.5 A3*.5 D4 | C4*1.5 B3*.5 B3*.5 D3*.5 | G3*1.5 G3*.5 G3 | A3 B3*1.5 B3*.5"
+[tune.parts.D]
+band = "G | Am | G"
+play = "B3*2 A3*.5 B3*.5 | C4 F#3 A3 | G3*2 -"
+[tune.parts.Z]
+band = "G"
+play = "-*3"

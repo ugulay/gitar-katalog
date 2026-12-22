@@ -1,0 +1,26 @@
+[[tune]]
+id = "we_wish_you"
+title = "We Wish You a Merry Christmas"
+genre = "holiday"
+level = 2
+bpm = 92
+beats = 3
+form = "A:soft B:soft C:soft D:groove E:groove A:groove B:groove C:full D:full E:full Z:end"
+[tune.parts.A]
+band = "C | C | F | G"
+play = "-*2 G3 | C4 C4*.5 D4*.5 C4*.5 B3*.5 | A3 A3 A3 | D4 D4*.5 E4*.5 D4*.5 C4*.5"
+[tune.parts.B]
+band = "G | C | C | Dm"
+play = "B3 G3 G3 | E4 E4*.5 F4*.5 E4*.5 D4*.5 | C4 A3 G3*.5 G3*.5 | A3 D4 B3"
+[tune.parts.C]
+band = "C | C | G | F"
+play = "C4*2 G3 | C4 C4 C4 | B3*2 B3 | C4 B3 A3"
+[tune.parts.D]
+band = "G | C | C | Dm"
+play = "G3*2 D4 | E4 D4*.5 D4*.5 C4*.5 C4*.5 | G4 G3 G3*.5 G3*.5 | A3 D4 B3"
+[tune.parts.E]
+band = "C"
+play = "C4*2 -"
+[tune.parts.Z]
+band = "C"
+play = "-*3"

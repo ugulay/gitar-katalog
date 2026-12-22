@@ -1,0 +1,26 @@
+[[tune]]
+id = "wayfaring_stranger"
+title = "Wayfaring Stranger"
+genre = "folk"
+level = 1
+bpm = 96
+beats = 4
+form = "A:soft B:soft C:groove D:groove E:groove Z:end"
+[tune.parts.A]
+band = "Em | Em | Em | Em"
+play = "-*3 B3 | E4 E4 G4 E4 | E4 D4 B3 A3 | B3*4"
+[tune.parts.B]
+band = "Em | Em | Em | Em"
+play = "_*3 A3*.5 B3*.5 | D4 E4 E4 G4 | A4 G4 E4 G4 | E4*4"
+[tune.parts.C]
+band = "Em | Em | Em | Em"
+play = "_*3 B3 | E4 E4 G4 E4 | E4 D4 B3 A3 | B3*4"
+[tune.parts.D]
+band = "Em | Em | Am | Am"
+play = "_*3 A3*.5 B3*.5 | D4 E4 E4 G4 | A4 G4 E4 D4 | E4*4"
+[tune.parts.E]
+band = "Em"
+play = "_*3 -"
+[tune.parts.Z]
+band = "Em"
+play = "-*4"

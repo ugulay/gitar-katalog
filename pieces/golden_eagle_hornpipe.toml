@@ -1,0 +1,30 @@
+[[tune]]
+id = "golden_eagle_hornpipe"
+title = "Golden Eagle Hornpipe"
+genre = "folk"
+level = 3
+bpm = 80
+beats = 4
+source = "Ryan's Mammoth Collection (1883)"
+form = "A:soft B:soft C:soft B:groove D:groove E:groove D:groove E:full F:full Z:end"
+[tune.parts.A]
+band = "C | C | C | G"
+play = "-*3 E3*.5 D3*.5 | C3*.5 E2*.5 G2*.5 C3*.5 E3*.5 G2*.5 C3*.5 E3*.5 | G3*.5 C3*.5 E3*.5 G3*.5 C4*.5 E4*.5 D4*.5 C4*.5 | B3*.5 A3*.5 G3*.5 F#3*.5 F3*.5 D3*.5 B2*.5 G2*.5"
+[tune.parts.B]
+band = "C | C | C | G"
+play = "C3*.5 E3*.5 D3*.5 C3*.5 B2*.5 G2*.5 E3*.5 D3*.5 | C3*.5 E2*.5 G2*.5 C3*.5 E3*.5 G2*.5 C3*.5 E3*.5 | G3*.5 C3*.5 E3*.5 G3*.5 C4*.5 E4*.5 D4*.5 C4*.5 | B3*.5 G3*.5 F#3*.5 F3*.5 D3*.5 G2*.5 B2*.5 D3*.5"
+[tune.parts.C]
+band = "C | C | C | G"
+play = "C3 E3 C3 E3*.5 D3*.5 | C3*.5 E2*.5 G2*.5 C3*.5 E3*.5 G2*.5 C3*.5 E3*.5 | G3*.5 C3*.5 E3*.5 G3*.5 C4*.5 E4*.5 D4*.5 C4*.5 | B3*.5 A3*.5 G3*.5 F#3*.5 F3*.5 D3*.5 B2*.5 G2*.5"
+[tune.parts.D]
+band = "C | C | F | Dm"
+play = "C3 E3 C3 E4 | E4*.5 E3*.5 G#3*.5 B3*.5 E4*.5 D4*.5 C4*.5 B3*.5 | A3*.5 G#3*.5 A3*.5 B3*.5 C4*.5 B3*.5 C4*.5 C#4*.5 | D4*.5 D3*.5 F#3*.5 A3*.5 D4*.5 C4*.5 B3*.5 A3*.5"
+[tune.parts.E]
+band = "G | G | C | G"
+play = "A3*.5 G3*.5 G3*.5 F#3*.5 G3 D4*.5 E4*.5 | F4*.5 D4*.5 B3*.5 G3*.5 F#3*.5 G3*.5 A3*.5 B3*.5 | C4*.5 B3*.5 C4*.5 D4*.5 E4*.5 C4*.5 D4*.5 C4*.5 | B3*.5 D3*.5 F3*.5 A3*.5 G3*.5 B2*.5 E3*.5 D3*.5"
+[tune.parts.F]
+band = "C"
+play = "C3 E3 C3 -"
+[tune.parts.Z]
+band = "C"
+play = "-*4"

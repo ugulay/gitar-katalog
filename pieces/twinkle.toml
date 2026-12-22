@@ -1,0 +1,18 @@
+[[tune]]
+id = "twinkle"
+title = "Daha Dün Annemizin"
+genre = "children"
+composer = ""
+level = 1
+bpm = 92
+beats = 4
+form = "A:soft B:soft A:groove B:groove A:full Z:end"
+[tune.parts.A]
+band = "G | C G | C G | D G"
+play = "G3 G3 D4 D4 | E4 E4 D4*2 | C4 C4 B3 B3 | A3 A3 G3*2"
+[tune.parts.B]
+band = "G C | G D | G C | G D"
+play = "D4 D4 C4 C4 | B3 B3 A3*2 | D4 D4 C4 C4 | B3 B3 A3*2"
+[tune.parts.Z]
+band = "G"
+play = "-*4"

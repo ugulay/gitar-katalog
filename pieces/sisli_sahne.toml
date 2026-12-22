@@ -1,0 +1,22 @@
+# From the 6th string to the 1st; x is not played.
+[chords]
+Cmaj7 = "x 3 2 0 0 0"
+
+[[tune]]
+id = "sisli_sahne"
+title = "Sisli Sahne"
+by = "Gitar Öğretmeni"
+genre = "jazz"
+level = 2
+bpm = 88
+beats = 4
+form = "A:soft B:soft A:groove B:groove A:groove Z:end"
+[tune.parts.A]
+band = "Dm7 | G7 | Cmaj7 | Am7"
+play = "D3 F3 A3 C4 | B3 G3 F3 D3 | E3 G3 B3 D4 | C4 A3 G3 E3"
+[tune.parts.B]
+band = "Dm7 | G7 | Cmaj7 | Cmaj7"
+play = "F4*1.5 E4*.5 D4 C4 | B3*1.5 A3*.5 G3 F3 | E3 G3 B3*2 | A3 G3 E3*2"
+[tune.parts.Z]
+band = "Cmaj7"
+play = "Cmaj7*4"

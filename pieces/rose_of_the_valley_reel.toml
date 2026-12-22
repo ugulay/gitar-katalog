@@ -1,0 +1,33 @@
+[[tune]]
+id = "rose_of_the_valley_reel"
+title = "Rose of the Valley Reel"
+genre = "folk"
+level = 3
+bpm = 88
+beats = 4
+source = "Ryan's Mammoth Collection (1883)"
+form = "A:soft B:soft C:soft B:groove D:groove E:groove F:groove E:full G:full Z:end"
+[tune.parts.A]
+band = "G | G | G | G"
+play = "-*3 D4*.5 C4*.5 | B3*.5 A3*.5 G3*.5 B3*.5 A3*.5 G3*.5 F#3*.5 A3*.5 | G3*.5 B3*.5 D4*.5 F#4*.5 G4*.5 D4*.5 E4*.5 D4*.5 | B3*.5 A3*.5 G3*.5 B3*.5 A3*.5 G3*.5 F#3*.5 A3*.5"
+[tune.parts.B]
+band = "G | G | G | G"
+play = "G3*.5 B3*.5 D4*.5 F#4*.5 G4 D4*.5 C4*.5 | B3*.5 B3*.5 B3*.5 G3*.5 A3*.5 A3*.5 A3*.5 F#3*.5 | G3*.5 B3*.5 D4*.5 F#4*.5 G4*.5 D4*.5 E4*.5 D4*.5 | B3*.5 A3*.5 G3*.5 B3*.5 A3*.5 G3*.5 F#3*.5 A3*.5"
+[tune.parts.C]
+band = "G | G | G | G"
+play = "G3*.5 D3*.5 B2*.5 D3*.5 G3 D4*.5 C4*.5 | B3*.5 A3*.5 G3*.5 B3*.5 A3*.5 G3*.5 F#3*.5 A3*.5 | G3*.5 B3*.5 D4*.5 F#4*.5 G4*.5 D4*.5 E4*.5 D4*.5 | B3*.5 A3*.5 G3*.5 B3*.5 A3*.5 G3*.5 F#3*.5 A3*.5"
+[tune.parts.D]
+band = "G | D | G | C"
+play = "G3*.5 D3*.5 B2*.5 D3*.5 G3 D4*.5 E4*.5 | F#4*.5 E4*.5 F#4*.5 G4*.5 F#4*.5 E4*.5 D4*.5 C4*.5 | B3*.5 C4*.5 D4*.5 E4*.5 F4*.5 E4*.5 F#4*.5 D4*.5 | G4*.5 F#4*.5 G4*.5 A4*.5 G4*.5 E4*.5 D4*.5 E4*.5"
+[tune.parts.E]
+band = "G | D | G | C"
+play = "F4*.5 D4*.5 C4*.5 A3*.5 G3 D4*.5 E4*.5 | F#4*.5 E4*.5 F#4*.5 G4*.5 F#4*.5 E4*.5 D4*.5 C4*.5 | B3*.5 C4*.5 D4*.5 E4*.5 F4*.5 E4*.5 F#4*.5 D4*.5 | G4*.5 F#4*.5 G4*.5 A4*.5 G4*.5 E4*.5 D4*.5 E4*.5"
+[tune.parts.F]
+band = "G | D | G | C"
+play = "G4*.5 D4*.5 C4*.5 A3*.5 G3 D4*.5 E4*.5 | F#4*.5 E4*.5 F#4*.5 G4*.5 F#4*.5 E4*.5 D4*.5 C4*.5 | B3*.5 C4*.5 D4*.5 E4*.5 F4*.5 E4*.5 F#4*.5 D4*.5 | G4*.5 F#4*.5 G4*.5 A4*.5 G4*.5 E4*.5 D4*.5 E4*.5"
+[tune.parts.G]
+band = "G"
+play = "G4*.5 D4*.5 C4*.5 A3*.5 G3 -"
+[tune.parts.Z]
+band = "G"
+play = "-*4"

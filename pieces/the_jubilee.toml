@@ -1,0 +1,27 @@
+[[tune]]
+id = "the_jubilee"
+title = "The Jubilee"
+genre = "folk"
+level = 2
+bpm = 92
+beats = 4
+source = "Aird's Airs (1778-1801)"
+form = "A:soft B:soft C:groove D:groove A:groove E:groove C:full D:full Z:end"
+[tune.parts.A]
+band = "C | G | F | C"
+play = "E4 C4*2 B3*.5 C4*.5 | D4 G3*2 A3*.5 B3*.5 | C4 B3*.5 A3*.5 G3 F3 | E3 D3 E3 C3"
+[tune.parts.B]
+band = "C | G | G | G"
+play = "E4 C4*2 B3*.5 C4*.5 | D4 G3*2 D4 | E4*.5 D4*.5 C4*.5 B3*.5 D4*.5 C4*.5 B3*.5 A3*.5 | G3*2 G3*2"
+[tune.parts.C]
+band = "G | C | G | C"
+play = "G3*.5 A3*.5 B3*.5 C4*.5 D4 D4 | G3 C4*2 E4 | G3*.5 A3*.5 B3*.5 C4*.5 D4 F4 | E4 C4 D4 B3"
+[tune.parts.D]
+band = "C | G | C | C"
+play = "E4 C4*2 B3*.5 C4*.5 | D4 G3*2 F3 | E3 D3*.5 C3*.5 E3*.5 D3*.5 C3*.5 D3*.5 | C3*2 C3*2"
+[tune.parts.E]
+band = "C | G | G | C"
+play = "E4 C4*2 B3*.5 C4*.5 | D4 G3*2 D4 | E4*.5 D4*.5 C4*.5 B3*.5 D4*.5 C4*.5 B3*.5 A3*.5 | G3*2 G3*2"
+[tune.parts.Z]
+band = "C"
+play = "-*4"

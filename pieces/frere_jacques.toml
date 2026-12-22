@@ -1,0 +1,24 @@
+[[tune]]
+id = "frere_jacques"
+title = "Tembel Çocuk"
+genre = "children"
+composer = ""
+level = 1
+bpm = 96
+beats = 4
+form = "A:soft B:soft C:soft D:soft A:groove B:groove C:full D:full Z:end"
+[tune.parts.A]
+band = "G | G"
+play = "G3 A3 B3 G3 | G3 A3 B3 G3"
+[tune.parts.B]
+band = "G | G"
+play = "B3 C4 D4*2 | B3 C4 D4*2"
+[tune.parts.C]
+band = "G | G"
+play = "D4*.5 E4*.5 D4*.5 C4*.5 B3 G3 | D4*.5 E4*.5 D4*.5 C4*.5 B3 G3"
+[tune.parts.D]
+band = "G D | D G"
+play = "G3 D3 G3*2 | G3 D3 G3*2"
+[tune.parts.Z]
+band = "G"
+play = "-*4"

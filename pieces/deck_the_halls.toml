@@ -1,0 +1,20 @@
+[[tune]]
+id = "deck_the_halls"
+title = "Deck the Halls"
+genre = "holiday"
+level = 2
+bpm = 92
+beats = 4
+form = "A:soft A:groove B:groove C:full Z:end"
+[tune.parts.A]
+band = "G | G | G | G"
+play = "D4*1.5 C4*.5 B3 A3 | G3 A3 B3 G3 | A3*.5 B3*.5 C4*.5 A3*.5 B3*1.5 A3*.5 | G3 F#3 G3*2"
+[tune.parts.B]
+band = "Am | G | G | D"
+play = "A3*1.5 B3*.5 C4 A3 | B3*1.5 C4*.5 D4 A3 | B3*.5 C4*.5 D4 E4*.5 F#4*.5 G4 | F#4 E4 D4*2"
+[tune.parts.C]
+band = "G | G | C | G"
+play = "D4*1.5 C4*.5 B3 A3 | G3 A3 B3 G3 | E4*.5 E4*.5 E4*.5 E4*.5 D4*1.5 C4*.5 | B3 A3 G3*2"
+[tune.parts.Z]
+band = "G"
+play = "-*4"

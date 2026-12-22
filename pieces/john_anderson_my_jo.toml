@@ -1,0 +1,36 @@
+[[tune]]
+id = "john_anderson_my_jo"
+title = "John Anderson My Jo"
+genre = "folk"
+level = 2
+bpm = 92
+beats = 4
+source = "Aird's Airs (1778-1801)"
+form = "A:soft B:soft C:soft D:groove E:groove F:groove G:groove D:full H:full Z:end"
+[tune.parts.A]
+band = "Em | Em | Em | D"
+play = "-*3 D3 | B2 E3 E3 F#3 | G3*2 G3 A3 | F#3 D3 D3*1.5 E3*.5"
+[tune.parts.B]
+band = "D | Em | Em | Em"
+play = "D3*3 E3*.5 D3*.5 | B2 E3 E3 F#3 | G3 F#3 G3 A3 | B3 A3 G3 A3"
+[tune.parts.C]
+band = "Em | Em | G | D"
+play = "B3*3 C4 | B3 A3 G3 A3 | B3 C4 D4 B3 | A3 G3 F#3 G3"
+[tune.parts.D]
+band = "Am | Em | Em | Em"
+play = "A3*2 G3 A3 | B3 G3 A3 F#3 | G3 E3 F#3 B3 | B2 E3 E3 D#3"
+[tune.parts.E]
+band = "Em | Em | Em | D"
+play = "E3*3 D4 | B3 E4 E4 F#4 | G4*2 G4 A4 | F#4 D4 D4 E4"
+[tune.parts.F]
+band = "D | Em | Em | B"
+play = "D4*2 E4 D4 | B3 E4 E4 F#4 | G4*2 F#4 E4 | F#4 D4 B3 B3"
+[tune.parts.G]
+band = "G | G | G | D"
+play = "B3*3 D4*.5 C4*.5 | B3 G3 D4 G3 | G4 G3 D4 G3 | D3 E3 F#3 G3"
+[tune.parts.H]
+band = "Em"
+play = "E3*3 -"
+[tune.parts.Z]
+band = "Em"
+play = "-*4"

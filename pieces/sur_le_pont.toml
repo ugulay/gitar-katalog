@@ -1,0 +1,17 @@
+[[tune]]
+id = "sur_le_pont"
+title = "Sur le pont d'Avignon"
+genre = "children"
+level = 1
+bpm = 96
+beats = 4
+form = "A:soft B:groove A:groove B:groove Z:end"
+[tune.parts.A]
+band = "G | D | G | D"
+play = "G3 G3 G3*2 | A3 A3 A3*2 | B3 C4 D4 G3 | F#3 G3 A3 D3"
+[tune.parts.B]
+band = "G | D | G | G"
+play = "G3 G3 G3*2 | A3 A3 A3*2 | B3 C4 D4 G3 | A3 F#3 G3*2"
+[tune.parts.Z]
+band = "G"
+play = "-*4"

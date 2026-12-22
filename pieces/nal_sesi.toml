@@ -1,0 +1,24 @@
+# From the 6th string to the 1st; x is not played.
+[chords]
+C = "x 3 2 0 1 0"
+G = "3 2 0 0 0 3"
+D = "x x 0 2 3 2"
+
+[[tune]]
+id = "nal_sesi"
+title = "Nal Sesi"
+by = "Gitar Öğretmeni"
+genre = "country"
+level = 2
+bpm = 100
+beats = 4
+form = "A:soft A:groove B:groove A:full B:full Z:end"
+[tune.parts.A]
+band = "G | D | C | G"
+play = "6.3 G 5.2 G | 4.0 D 4.0 D | 5.3 C 4.2 C | 6.3 G 5.2 G"
+[tune.parts.B]
+band = "Em | C | D | G"
+play = "G3 B3 E4 B3 | G3 C4 E4 C4 | F#4 D4 A3 F#3 | G3*4"
+[tune.parts.Z]
+band = "G"
+play = "G*4"

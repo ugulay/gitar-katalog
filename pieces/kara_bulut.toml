@@ -1,0 +1,18 @@
+[[tune]]
+id = "kara_bulut"
+title = "Kara Bulut"
+by = "Gitar Öğretmeni"
+genre = "metal"
+level = 2
+bpm = 92
+beats = 4
+form = "A:soft B:soft A:groove B:full A:full Z:end"
+[tune.parts.A]
+band = "Em | Em | C | D"
+play = "E2*.5 E2*.5 B2 E2*.5 E2*.5 C3 | E2*.5 E2*.5 B2 A2 G2 | 5.3+4.5 5.3+4.5 5.3+4.5 5.3+4.5 | 4.0+3.2 4.0+3.2 4.0+3.2 4.0+3.2"
+[tune.parts.B]
+band = "Em | F | Em | F"
+play = "6.0+5.2*2 6.0+5.2*2 | 6.1+5.3*2 6.1+5.3*2 | 6.0+5.2*2 6.0+5.2*2 | 6.1+5.3*2 6.1+5.3*2"
+[tune.parts.Z]
+band = "Em"
+play = "-*4"

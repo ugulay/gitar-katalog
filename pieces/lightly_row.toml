@@ -1,0 +1,20 @@
+[[tune]]
+id = "lightly_row"
+title = "Lightly Row"
+genre = "children"
+level = 1
+bpm = 96
+beats = 4
+form = "A:soft B:groove C:groove B:groove Z:end"
+[tune.parts.A]
+band = "G | Am | G | G"
+play = "D4 B3 B3*2 | C4 A3 A3*2 | G3 A3 B3 C4 | D4 D4 D4*2"
+[tune.parts.B]
+band = "G | Am | G | G"
+play = "D4 B3 B3*2 | C4 A3 A3*2 | G3 B3 D4 D4 | G3*4"
+[tune.parts.C]
+band = "D | Am | G | G"
+play = "A3 A3 A3 A3 | A3 B3 C4*2 | B3 B3 B3 B3 | B3 C4 D4*2"
+[tune.parts.Z]
+band = "G"
+play = "-*4"

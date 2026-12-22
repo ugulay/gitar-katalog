@@ -1,0 +1,30 @@
+[[tune]]
+id = "miss_mcclouds_reel"
+title = "Miss McCloud's Reel"
+genre = "folk"
+level = 3
+bpm = 88
+beats = 4
+source = "Ryan's Mammoth Collection (1883)"
+form = "A:soft B:soft C:soft B:groove D:groove E:groove D:groove E:full F:full Z:end"
+[tune.parts.A]
+band = "G | C | G | C"
+play = "-*3 B3*.5 A3*.5 | G3 G4 E4*.5 D4*.5 E4*.5 G4*.5 | B3 B3*.5 A3*.5 B3*.5 C4*.5 B3*.5 A3*.5 | G3 G4 E4*.5 D4*.5 E4*.5 G4*.5"
+[tune.parts.B]
+band = "Am | C | G | C"
+play = "A3 A3*.5 G3*.5 A3*.5 C4*.5 B3*.5 A3*.5 | G3 G4 E4*.5 D4*.5 E4*.5 G4*.5 | B3 B3*.5 A3*.5 B3*.5 C4*.5 D4 | E4*1.5 F#4*.5 E4*.5 D4*.5 E4*.5 F#4*.5"
+[tune.parts.C]
+band = "G | C | G | C"
+play = "G4*.5 E4*.5 D4*.5 B3*.5 A3 B3*.5 A3*.5 | G3 G4 E4*.5 D4*.5 E4*.5 G4*.5 | B3 B3*.5 A3*.5 B3*.5 C4*.5 B3*.5 A3*.5 | G3 G4 E4*.5 D4*.5 E4*.5 G4*.5"
+[tune.parts.D]
+band = "G | G | G | G"
+play = "G4*.5 E4*.5 D4*.5 B3*.5 A3 B3*.5 A3*.5 | G3*.5 A3*.5 B3*.5 C4*.5 D4*.5 B3*.5 G3*.5 A3*.5 | B3 B3*.5 A3*.5 B3*.5 C4*.5 B3*.5 A3*.5 | G3*.5 A3*.5 B3*.5 C4*.5 D4*.5 B3*.5 G3*.5 B3*.5"
+[tune.parts.E]
+band = "Am | G | G | C"
+play = "A3 A3*.5 G3*.5 A3*.5 C4*.5 B3*.5 A3*.5 | G3*.5 A3*.5 B3*.5 C4*.5 D4*.5 B3*.5 G3*.5 A3*.5 | B3 B3*.5 A3*.5 B3*.5 C4*.5 D4 | E4*1.5 F#4*.5 E4*.5 D4*.5 E4*.5 F#4*.5"
+[tune.parts.F]
+band = "G"
+play = "G4*.5 E4*.5 D4*.5 B3*.5 A3 -"
+[tune.parts.Z]
+band = "G"
+play = "-*4"

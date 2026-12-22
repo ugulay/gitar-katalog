@@ -1,0 +1,23 @@
+[[tune]]
+id = "row_your_boat"
+title = "Row, Row, Row Your Boat"
+genre = "children"
+level = 1
+bpm = 96
+beats = 3
+form = "A:soft B:soft C:groove D:groove A:groove B:groove C:groove D:groove Z:end"
+[tune.parts.A]
+band = "G | G | G | G"
+play = "G3*3 | G3*3 | G3*2 A3 | B3*3"
+[tune.parts.B]
+band = "G | G | G | G"
+play = "B3*2 A3 | B3*2 C4 | D4*3 | D4*3"
+[tune.parts.C]
+band = "G | G | G | G"
+play = "G4 G4 G4 | D4 D4 D4 | B3 B3 B3 | G3 G3 G3"
+[tune.parts.D]
+band = "G | G | G | G"
+play = "D4*2 C4 | B3*2 A3 | G3*3 | G3*3"
+[tune.parts.Z]
+band = "G"
+play = "-*3"

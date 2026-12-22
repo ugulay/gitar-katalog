@@ -1,0 +1,24 @@
+[[tune]]
+id = "after_the_hare_reel"
+title = "After the Hare Reel"
+genre = "folk"
+level = 3
+bpm = 88
+beats = 4
+source = "Ryan's Mammoth Collection (1883)"
+form = "A:soft B:soft A:groove B:groove C:groove D:groove C:full D:full Z:end"
+[tune.parts.A]
+band = "G | D | G | G"
+play = "D3*.5 G3*.5 B3*.5 G3*.5 D4*.5 G3*.5 B3*.5 G3*.5 | D3*.5 G3*.5 B3*.5 D4*.5 C4*.5 A3*.5 A3 | D3*.5 G3*.5 B3*.5 G3*.5 D4*.5 G3*.5 B3*.5 G3*.5 | G4*.5 E4*.5 D4*.5 C4*.5 B3*.5 G3*.5 A3*.5 F#3*.5"
+[tune.parts.B]
+band = "G | D | G | C"
+play = "D3*.5 G3*.5 B3*.5 G3*.5 D4*.5 G3*.5 B3*.5 G3*.5 | D3*.5 G3*.5 B3*.5 D4*.5 C4*.5 A3*.5 A3*.5 F#4*.5 | G4*.5 F#4*.5 G4*.5 D4*.5 E4*.5 G4*.5 D4*.5 B3*.5 | C4*.5 E4*.5 D4*.5 C4*.5 B3*.5 G3*.5 G3"
+[tune.parts.C]
+band = "G | C | G | G"
+play = "D4 G4*.5 F#4*.5 G4*.5 D4*.5 E4*.5 D4*.5 | E4*.5 F#4*.5 G4*.5 E4*.5 D4*.5 B3*.5 C4*.5 A3*.5 | A3*.5 D4*.5 G4*.5 F#4*.5 G4*.5 D4*.5 E4*.5 G4*.5 | D4*.5 B3*.5 C4*.5 A3*.5 D4*.5 C4*.5 B3*.5 G3*.5"
+[tune.parts.D]
+band = "G | G | Em | G"
+play = "G3*.5 D4*.5 G4*.5 F#4*.5 G4*.5 D4*.5 E4*.5 G4*.5 | D4*.5 B3*.5 C4*.5 A3*.5 B3*.5 G3*.5 A3*.5 G3*.5 | E3 D3*.5 G3*.5 G3*.5 A3*.5 B3*.5 G3*.5 | G4*.5 E4*.5 D4*.5 B3*.5 A3*.5 B3*.5 G3"
+[tune.parts.Z]
+band = "G"
+play = "-*4"

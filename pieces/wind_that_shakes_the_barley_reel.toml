@@ -1,0 +1,21 @@
+[[tune]]
+id = "wind_that_shakes_the_barley_reel"
+title = "The Wind That Shakes the Barley"
+genre = "folk"
+level = 3
+bpm = 88
+beats = 4
+source = "Ryan's Mammoth Collection (1883)"
+form = "A:soft A:groove B:groove C:full Z:end"
+[tune.parts.A]
+band = "C | F | C | F"
+play = "G3 G3*.5 A3*.5 G3*.5 E3*.5 D3*.5 C3*.5 | A3 A3*.5 G3*.5 A3 C4 | G3 G3*.5 A3*.5 G3*.5 E3*.5 D3*.5 C3*.5 | F4*.5 E4*.5 D4*.5 C4*.5 A3 C4"
+[tune.parts.B]
+band = "C | C | C | C"
+play = "E4 E4*.5 C4*.5 F4 F4*.5 D4*.5 | E4 E4*.5 C4*.5 D4*.5 B3*.5 A3*.5 G3*.5 | E4 E4*.5 C4*.5 F4 F4*.5 D4*.5 | G4*.5 E4*.5 D4*.5 C4*.5 A3 C4"
+[tune.parts.C]
+band = "C | C | C | C"
+play = "E4 E4*.5 C4*.5 F4 F4*.5 D4*.5 | E4 E4*.5 C4*.5 D4*.5 B3*.5 A3*.5 G3*.5 | C4*.5 D4*.5 E4*.5 F4*.5 G4*.5 E4*.5 A4*.5 G4*.5 | F4*.5 E4*.5 D4*.5 C4*.5 A3 C4"
+[tune.parts.Z]
+band = "C"
+play = "-*4"

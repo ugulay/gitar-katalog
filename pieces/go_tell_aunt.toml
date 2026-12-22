@@ -1,0 +1,17 @@
+[[tune]]
+id = "go_tell_aunt"
+title = "Go Tell Aunt Rhody"
+genre = "folk"
+level = 1
+bpm = 96
+beats = 4
+form = "A:soft B:groove A:groove B:groove Z:end"
+[tune.parts.A]
+band = "G | G | Am | G"
+play = "B3*2 B3 A3 | G3*2 G3*2 | A3*2 A3 C4 | B3 A3 G3*2"
+[tune.parts.B]
+band = "G | G | D | G"
+play = "D4*2 D4 C4 | B3*2 B3*2 | A3 G3 A3 B3 | G3*4"
+[tune.parts.Z]
+band = "G"
+play = "-*4"

@@ -1,0 +1,26 @@
+[[tune]]
+id = "londonderry_air"
+title = "Londonderry Air"
+genre = "folk"
+level = 3
+bpm = 84
+beats = 4
+form = "A:soft B:soft C:groove D:groove E:full Z:end"
+[tune.parts.A]
+band = "C | C | F | C"
+play = "-*2.5 B2*.5 C3*.5 D3*.5 | E3*1.5 D3*.5 E3*.5 A3*.5 G3*.5 E3*.5 | D3*.5 C3*.5 A2*1.5 C3*.5 E3*.5 F3*.5 | G3*1.5 A3*.5 G3*.5 E3*.5 C3*.5 E3*.5"
+[tune.parts.B]
+band = "G | C | F | C"
+play = "D3*2.5 B2*.5 C3*.5 D3*.5 | E3*1.5 D3*.5 E3*.5 A3*.5 G3*.5 E3*.5 | D3*.5 C3*.5 A2*1.5 B2*.5 C3*.5 D3*.5 | E3*1.5 F3*.5 E3*.5 D3*.5 C3*.5 D3*.5"
+[tune.parts.C]
+band = "F | F | C | C"
+play = "C3*2.5 G3*.5 A3*.5 B3*.5 | C4*1.5 B3*.5 B3*.5 A3*.5 G3*.5 A3*.5 | G3*.5 E3*.5 C3*1.5 G3*.5 A3*.5 B3*.5 | C4*1.5 B3*.5 B3*.5 A3*.5 G3*.5 E3*.5"
+[tune.parts.D]
+band = "G | Am | C | Am"
+play = "D3*2.5 G3*.5 G3*.5 G3*.5 | E4*1.5 D4*.5 D4*.5 C4*.5 A3*.5 C4*.5 | G3*.5 E3*.5 C3*1.5 B2*.5 C3*.5 D3*.5 | E3*.5 A3*.5 G3*.5 E3*.5 D3*.5 C3*.5 A2*.5 B2*.5"
+[tune.parts.E]
+band = "C"
+play = "C3*2.5 -*1.5"
+[tune.parts.Z]
+band = "C"
+play = "-*4"

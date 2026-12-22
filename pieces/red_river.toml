@@ -1,0 +1,23 @@
+[[tune]]
+id = "red_river"
+title = "Red River Valley"
+genre = "country"
+level = 1
+bpm = 96
+beats = 4
+form = "A:soft B:groove C:groove D:groove Z:end"
+[tune.parts.A]
+band = "G | G | C | G"
+play = "-*2 D3 G3 | B3*1.5 B3*.5 A3 G3 | A3 G3 E3 G3 | _*2 D3 G3"
+[tune.parts.B]
+band = "G | Am | D | G"
+play = "B3 G3 B3 D4 | C4 B3 A3*2 | _*2 D4 C4 | B3*1.5 B3*.5 A3 G3"
+[tune.parts.C]
+band = "D | C | D | G"
+play = "A3 B3 D4 C4 | _*2 E3 E3 | D3 F#3 G3 A3 | B3 A3 G3*2"
+[tune.parts.D]
+band = "G"
+play = "_*2 -*2"
+[tune.parts.Z]
+band = "G"
+play = "-*4"

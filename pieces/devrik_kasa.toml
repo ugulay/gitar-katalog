@@ -1,0 +1,18 @@
+[[tune]]
+id = "devrik_kasa"
+title = "Devrik Kasa"
+by = "Gitar Öğretmeni"
+genre = "rock"
+level = 3
+bpm = 116
+beats = 4
+form = "A:soft A:groove B:groove A:full B:full Z:end"
+[tune.parts.A]
+band = "Em | Em | G | A"
+play = "E2*.5 E2*.5 G2 E2*.5 A2*.5 G2 | E2*.5 E2*.5 G2 A2*.5 G2*.5 E2 | G2*.5 G2*.5 B2 G2*.5 C3*.5 B2 | A2*.5 A2*.5 C3 D3*.5 C3*.5 A2"
+[tune.parts.B]
+band = "C | D | Em | Em"
+play = "5.3+4.5 5.3+4.5*.5 5.3+4.5*.5 5.3+4.5 5.3+4.5*.5 5.3+4.5*.5 | 4.0+3.2 4.0+3.2*.5 4.0+3.2*.5 4.0+3.2 4.0+3.2*.5 4.0+3.2*.5 | 6.0+5.2 6.0+5.2*.5 6.0+5.2*.5 6.0+5.2 6.0+5.2*.5 6.0+5.2*.5 | E3*.5 D3*.5 B2*.5 A2*.5 G2 E2"
+[tune.parts.Z]
+band = "Em"
+play = "-*4"

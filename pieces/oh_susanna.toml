@@ -1,0 +1,26 @@
+[[tune]]
+id = "oh_susanna"
+title = "Oh! Susanna"
+genre = "country"
+composer = "Stephen Foster"
+level = 2
+bpm = 104
+beats = 4
+form = "P:soft A:soft B:groove A:full E:full Z:end"
+[tune.parts.P]
+band = "G"
+play = "-*3 G3*.5 A3*.5"
+[tune.parts.A]
+band = "G | G | G | D | G | G | G D"
+play = """
+B3 D4 D4*1.5 E4*.5 | D4 B3 G3*1.5 A3*.5 | B3 B3 A3 G3 | A3*3 G3*.5 A3*.5
+| B3 D4 D4*1.5 E4*.5 | D4 B3 G3*1.5 A3*.5 | B3 B3 A3 A3"""
+[tune.parts.B]
+band = "G | C | C | G | D"
+play = "G3*4 | C4*2 C4*2 | E4 E4*2 E4 | D4 D4 B3 G3 | A3*3 G3*.5 A3*.5"
+[tune.parts.E]
+band = "G"
+play = "G3*4"
+[tune.parts.Z]
+band = "G"
+play = "-*4"

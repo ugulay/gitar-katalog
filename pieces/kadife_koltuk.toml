@@ -1,0 +1,25 @@
+# From the 6th string to the 1st; x is not played.
+[chords]
+G7 = "3 2 0 0 0 1"
+Am7 = "x 0 2 0 1 0"
+Dm7 = "x x 0 2 1 1"
+Cmaj7 = "x 3 2 0 0 0"
+
+[[tune]]
+id = "kadife_koltuk"
+title = "Kadife Koltuk"
+by = "Gitar Öğretmeni"
+genre = "jazz"
+level = 2
+bpm = 80
+beats = 4
+form = "A:soft B:groove A:groove B:groove A:groove Z:end"
+[tune.parts.A]
+band = "Dm7 | G7 | Cmaj7 | Am7"
+play = "Dm7*1.5 Dm7*1.5 Dm7 | G7*1.5 G7*1.5 G7 | Cmaj7*1.5 Cmaj7*1.5 Cmaj7 | Am7*1.5 Am7*1.5 Am7"
+[tune.parts.B]
+band = "Dm7 | G7 | Cmaj7 | E7"
+play = "A3 C4 F4 E4 | D4 B3 A#3 A3 | G3 B3 E4 D4 | D4 B3 G#3 E3"
+[tune.parts.Z]
+band = "Cmaj7"
+play = "Cmaj7*4"

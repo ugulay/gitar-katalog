@@ -1,0 +1,21 @@
+[[tune]]
+id = "symphony_40"
+title = "Symphony No. 40"
+composer = "Mozart"
+genre = "classical"
+level = 3
+bpm = 84
+beats = 4
+form = "A:soft B:soft C:groove A:groove B:groove C:full Z:end"
+[tune.parts.A]
+band = "Em | Em | Em | Am"
+play = "-*3 C4*.5 B3*.5 | B3 C4*.5 B3*.5 B3 C4*.5 B3*.5 | B3 G4 - G4*.5 F#4*.5 | E4 E4*.5 D4*.5 C4 C4*.5 B3*.5"
+[tune.parts.B]
+band = "D | D | D | B"
+play = "A3 A3 - B3*.5 A3*.5 | A3 B3*.5 A3*.5 A3 B3*.5 A3*.5 | A3 F#4 - F#4*.5 E4*.5 | D#4 D4*.5 C4*.5 B3 B3*.5 A3*.5"
+[tune.parts.C]
+band = "Em"
+play = "G3 G3 - -"
+[tune.parts.Z]
+band = "Em"
+play = "-*4"

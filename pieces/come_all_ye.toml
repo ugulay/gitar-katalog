@@ -1,0 +1,29 @@
+[[tune]]
+id = "come_all_ye"
+title = "O Come, All Ye Faithful"
+genre = "holiday"
+level = 1
+bpm = 96
+beats = 4
+form = "A:soft B:soft C:groove D:groove E:groove F:groove Z:end"
+[tune.parts.A]
+band = "C | C | G | C"
+play = "-*3 C4 | C4*2 G3 C4 | D4*2 G3*2 | E4 D4 E4 F4"
+[tune.parts.B]
+band = "C | F | G | G"
+play = "E4*2 D4 C4 | C4*2 B3 A3 | B3 C4 D4 E4 | B3*2 A3*1.5 G3*.5"
+[tune.parts.C]
+band = "C | C | F | G"
+play = "G3*4 | G4*2 F4 E4 | F4*2 E4*2 | D4 E4 C4 D4"
+[tune.parts.D]
+band = "G | C | C | C"
+play = "B3*1.5 A3*.5 G3 C4 | C4 B3 C4 D4 | C4*2 G3 E4 | E4 D4 E4 F4"
+[tune.parts.E]
+band = "C | F | G | C"
+play = "E4*2 D4 E4 | F4 E4 D4 C4 | B3*2 C4 F4 | E4*2 D4*1.5 C4*.5"
+[tune.parts.F]
+band = "C"
+play = "C4*3 -"
+[tune.parts.Z]
+band = "C"
+play = "-*4"

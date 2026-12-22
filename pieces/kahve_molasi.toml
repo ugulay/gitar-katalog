@@ -1,0 +1,24 @@
+# From the 6th string to the 1st; x is not played.
+[chords]
+E7 = "0 2 0 1 0 0"
+A7 = "x 0 2 0 2 0"
+B7 = "x 2 1 2 0 2"
+
+[[tune]]
+id = "kahve_molasi"
+title = "Kahve Molası"
+by = "Gitar Öğretmeni"
+genre = "blues"
+level = 2
+bpm = 108
+beats = 4
+form = "A:soft A:groove B:groove A:full Z:end"
+[tune.parts.A]
+band = "E7 | E7 | A7 | E7"
+play = "6.0+5.2 6.0+5.2 6.0+5.4 6.0+5.4 | 6.0+5.2 6.0+5.2 6.0+5.4 6.0+5.4 | 5.0+4.2 5.0+4.2 5.0+4.4 5.0+4.4 | 6.0+5.2 6.0+5.2 6.0+5.4 6.0+5.4"
+[tune.parts.B]
+band = "A7 | A7 | B7 | E7"
+play = "A7*2 A7*2 | A7*2 A7*2 | B7*2 B7*2 | E7*2 E7*2"
+[tune.parts.Z]
+band = "E7"
+play = "E7*4"

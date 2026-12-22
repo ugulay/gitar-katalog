@@ -1,0 +1,30 @@
+[[tune]]
+id = "la_rochelle"
+title = "La Rochelle"
+genre = "folk"
+level = 2
+bpm = 92
+beats = 4
+source = "Aird's Airs (1778-1801)"
+form = "A:soft B:soft C:soft B:groove D:groove E:groove D:groove E:full F:full Z:end"
+[tune.parts.A]
+band = "G | G | G | Am"
+play = "-*3 D4 | D4 B3 B3 D4 | D4 B3 B3 D4 | E4 C4 A3 F#3"
+[tune.parts.B]
+band = "G | G | G | Am"
+play = "G3*.5 F#3*.5 G3*.5 A3*.5 G3 D4 | D4 B3 B3 D4 | D4 B3 B3 D4 | E4 C4 A3 F#3"
+[tune.parts.C]
+band = "G | G | G | Am"
+play = "G3*2 G3 D4 | D4 B3 B3 D4 | D4 B3 B3 D4 | E4 C4 A3 F#3"
+[tune.parts.D]
+band = "G | D | G | C"
+play = "G3*2 G3 A3*.5 G3*.5 | F#3 F#3 F#3 F#3 | G3 G3 G3 A3*.5 B3*.5 | C4 C4 C4 C4"
+[tune.parts.E]
+band = "G | D | G | C"
+play = "B3*.5 A3*.5 B3*.5 C4*.5 B3 B3 | F#3 F#3 F#3 F#3 | G3 G3 G3 A3*.5 B3*.5 | C4 A3 G3 F#3"
+[tune.parts.F]
+band = "G"
+play = "G3*2 G3 -"
+[tune.parts.Z]
+band = "G"
+play = "-*4"

@@ -1,0 +1,26 @@
+[[tune]]
+id = "saints"
+title = "Azizler Yürürken"
+genre = "jazz"
+composer = ""
+level = 1
+bpm = 120
+beats = 4
+form = "P:soft A:soft B:groove C:groove A:full B:full Z:end"
+[tune.parts.P]
+band = "G"
+play = "- G3 B3 C4"
+[tune.parts.A]
+band = "G | G | G | G"
+play = "D4*4 | _ G3 B3 C4 | D4*4 | _ G3 B3 C4"
+[tune.parts.B]
+band = "G | G | D | D | G | G | C | C | G | D | G"
+play = """
+D4*2 B3*2 | G3*2 B3*2 | A3*4 | _*2 B3 A3 | G3*3 G3 | B3*2 D4*2 | D4 C4*3 | _*2 B3 C4
+| D4*2 B3*2 | G3*2 A3*2 | G3*4"""
+[tune.parts.C]
+band = "G"
+play = "- G3 B3 C4"
+[tune.parts.Z]
+band = "G"
+play = "-*4"

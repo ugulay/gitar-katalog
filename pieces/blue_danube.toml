@@ -1,0 +1,27 @@
+[[tune]]
+id = "blue_danube"
+title = "The Blue Danube"
+composer = "Strauss"
+genre = "classical"
+level = 2
+bpm = 92
+beats = 3
+form = "A:soft B:soft C:soft D:groove E:groove A:groove B:groove C:full D:full E:full Z:end"
+[tune.parts.A]
+band = "G | G | G | G"
+play = "-*2 G2 | G2 B2 D3 | D3*2 D4 | D4*2 B3"
+[tune.parts.B]
+band = "G | G | G | G"
+play = "B3*2 G2 | G2 B2 D3 | D3*2 D4 | D4*2 C4"
+[tune.parts.C]
+band = "C | D | C | C"
+play = "C4*2 F#2 | F#2 A2 E3 | E3*2 E4 | E4*2 C4"
+[tune.parts.D]
+band = "C | D | C | Em"
+play = "C4*2 F#2 | F#2 A2 E3 | E3*2 E4 | E4*2 B3"
+[tune.parts.E]
+band = "G"
+play = "B3*2 -"
+[tune.parts.Z]
+band = "G"
+play = "-*3"

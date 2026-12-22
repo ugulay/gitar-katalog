@@ -1,0 +1,30 @@
+[[tune]]
+id = "beaux_of_oak_hill_reel"
+title = "Beaux of Oak Hill Reel"
+genre = "folk"
+level = 3
+bpm = 88
+beats = 4
+source = "Ryan's Mammoth Collection (1883)"
+form = "A:soft B:soft C:soft B:groove D:groove E:groove D:groove E:full F:full Z:end"
+[tune.parts.A]
+band = "G | G | Am | G"
+play = "-*3 G3*.5 E3*.5 | D3*.5 B2*.5 G2*.5 B2*.5 D3 G3*.5 F#3*.5 | E3*.5 D3*.5 E3*.5 G3*.5 A3 G3*.5 A3*.5 | B3*.5 C4*.5 B3*.5 A3*.5 B3*.5 C4*.5 B3*.5 A3*.5"
+[tune.parts.B]
+band = "Em | G | Am | G"
+play = "G3*.5 A3*.5 B3*.5 G3*.5 E3 G3*.5 E3*.5 | D3*.5 B2*.5 G2*.5 B2*.5 D3 G3*.5 F#3*.5 | E3*.5 D3*.5 E3*.5 G3*.5 A3 G3*.5 A3*.5 | B3*.5 C4*.5 B3*.5 A3*.5 G3*.5 B3*.5 D4*.5 C4*.5"
+[tune.parts.C]
+band = "Em | G | Am | G"
+play = "B3 G3 G3 G3*.5 E3*.5 | D3*.5 B2*.5 G2*.5 B2*.5 D3 G3*.5 F#3*.5 | E3*.5 D3*.5 E3*.5 G3*.5 A3 G3*.5 A3*.5 | B3*.5 C4*.5 B3*.5 A3*.5 B3*.5 C4*.5 B3*.5 A3*.5"
+[tune.parts.D]
+band = "G | G | C | G"
+play = "B3 G3 G3 B3*.5 C4*.5 | D4*.5 B3*.5 G3*.5 B3*.5 D4 C4*.5 B3*.5 | C4*.5 B3*.5 C4*.5 D4*.5 E4 D4*.5 C4*.5 | B3*.5 C4*.5 D4*.5 B3*.5 G3*.5 B3*.5 C4*.5 B3*.5"
+[tune.parts.E]
+band = "C | G | Am | G"
+play = "C4*.5 A3*.5 B3*.5 G3*.5 E3 G3*.5 E3*.5 | D3*.5 B2*.5 G2*.5 B2*.5 D3 G3*.5 E3*.5 | E3*.5 D3*.5 E3*.5 G3*.5 A3 G3*.5 A3*.5 | B3*.5 C4*.5 B3*.5 A3*.5 G3*.5 B3*.5 D4*.5 C4*.5"
+[tune.parts.F]
+band = "G"
+play = "B3 G3 G3 -"
+[tune.parts.Z]
+band = "G"
+play = "-*4"

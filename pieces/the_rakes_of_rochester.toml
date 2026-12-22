@@ -1,0 +1,30 @@
+[[tune]]
+id = "the_rakes_of_rochester"
+title = "The Rakes of Rochester"
+genre = "folk"
+level = 2
+bpm = 92
+beats = 4
+source = "Aird's Airs (1778-1801)"
+form = "A:soft B:soft C:soft B:groove D:groove E:groove D:groove E:full F:full Z:end"
+[tune.parts.A]
+band = "C | C | F | F"
+play = "-*3 G4*.5 F4*.5 | E4 C4*2 G3 | A3*2 G3 C4 | B3 C4 F4 E4"
+[tune.parts.B]
+band = "G | C | F | G"
+play = "D4*.5 C4*.5 B3*.5 A3*.5 G3 G4*.5 F4*.5 | E4 C4*2 G3 | A3*2 G3 C4 | B3 C4 E4*.5 D4*.5 C4*.5 B3*.5"
+[tune.parts.C]
+band = "C | C | F | F"
+play = "C4*2 C4 G4*.5 F4*.5 | E4 C4*2 G3 | A3*2 G3 C4 | B3 C4 F4 E4"
+[tune.parts.D]
+band = "C | C | C | C"
+play = "C4*2 C4 D4 | E4*2 D4 G4 | E4*2 D4 G4 | E4 D4*.5 C4*.5 B3 C4"
+[tune.parts.E]
+band = "G | C | C | C"
+play = "D4*.5 C4*.5 B3*.5 A3*.5 G3 D4 | E4*2 D4 G4 | E4*2 D4 G4 | F4*.5 E4*.5 D4*.5 C4*.5 E4*.5 D4*.5 C4*.5 B3*.5"
+[tune.parts.F]
+band = "C"
+play = "C4*2 C4 -"
+[tune.parts.Z]
+band = "C"
+play = "-*4"

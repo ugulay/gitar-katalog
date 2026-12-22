@@ -1,0 +1,48 @@
+[[tune]]
+id = "ding_dong_ding_dong"
+title = "Ding Dong, Ding Dong"
+genre = "folk"
+level = 2
+bpm = 92
+beats = 4
+source = "Aird's Airs (1778-1801)"
+form = "A:soft B:soft C:soft D:groove E:groove F:groove G:groove H:groove I:groove J:full K:full L:full Z:end"
+[tune.parts.A]
+band = "G | G | G | G"
+play = "-*3 D3 | G3 G3 F#3 A3 | G3*2 G3 -*.5 G3*.5 | B3 B3 D4 C4"
+[tune.parts.B]
+band = "G | C | G | C"
+play = "B3*3 G3 | E3*1.5 F#3*.5 G3 G3 | G3*2 A3*1.5 B3*.5 | C4 E4 D4 F#3"
+[tune.parts.C]
+band = "G | G | G | G"
+play = "G3*3 B3 | B3 B3 C4 C4 | B3*3 B3 | D4 C4 B3 A3"
+[tune.parts.D]
+band = "G | C | G | C"
+play = "D4*3 G3 | E3*1.5 F#3*.5 G3 G3 | G3*2 A3 B3 | C4 E4 D4 F#3"
+[tune.parts.E]
+band = "G | G | G | D"
+play = "G3*3 B3 | B3 B3 C4 C4 | B3*3 B3 | A3 E4 D4 F#3"
+[tune.parts.F]
+band = "G | G | G | G"
+play = "G3*3 G3 | _*3 A3 | B3*3 D3 | G3 G3 F#3 A3"
+[tune.parts.G]
+band = "G | G | G | C"
+play = "G3*2 G3 -*.5 G3*.5 | B3 B3 D4 C4 | B3*3 G3 | E3*1.5 F#3*.5 G3 G3"
+[tune.parts.H]
+band = "G | C | G | G"
+play = "G3*2 A3*1.5 B3*.5 | C4 E4 D4 F#3 | G3*3 B3 | B3 B3 C4 C4"
+[tune.parts.I]
+band = "G | G | G | C"
+play = "B3*3 B3 | D4 C4 B3 A3 | D4*3 G3 | E3*1.5 F#3*.5 G3 G3"
+[tune.parts.J]
+band = "G | C | G | G"
+play = "G3*2 A3 B3 | C4 E4 D4 F#3 | G3*3 B3 | B3 B3 C4 C4"
+[tune.parts.K]
+band = "G | D | G | G"
+play = "B3*3 B3 | A3 E4 D4 F#3 | G3*3 G3 | _*3 A3"
+[tune.parts.L]
+band = "G"
+play = "B3*3 -"
+[tune.parts.Z]
+band = "G"
+play = "-*4"

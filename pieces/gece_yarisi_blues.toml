@@ -1,0 +1,22 @@
+# From the 6th string to the 1st; x is not played.
+[chords]
+Em = "0 2 2 0 0 0"
+
+[[tune]]
+id = "gece_yarisi_blues"
+title = "Gece Yarısı Blues"
+by = "Gitar Öğretmeni"
+genre = "blues"
+level = 2
+bpm = 72
+beats = 4
+form = "A:soft A:groove B:groove A:full Z:end"
+[tune.parts.A]
+band = "Em | Am | Em | B7"
+play = "E3 G3 A3 B3 | A3 G3 E3 C3 | E3 G3 B3 D4 | B3 A3 F#3 D#3"
+[tune.parts.B]
+band = "Am | Em | B7 | Em"
+play = "C4*1.5 A3*.5 G3 E3 | B3*1.5 G3*.5 E3*2 | D#3 F#3 A3 B3 | G3 F#3 E3*2"
+[tune.parts.Z]
+band = "Em"
+play = "Em*4"

@@ -1,0 +1,33 @@
+[[tune]]
+id = "fishers_hornpipe"
+title = "Fisher's Hornpipe"
+genre = "folk"
+level = 3
+bpm = 80
+beats = 4
+source = "Ryan's Mammoth Collection (1883)"
+form = "A:soft B:soft C:soft B:groove D:groove E:groove F:groove E:full G:full Z:end"
+[tune.parts.A]
+band = "C | C | C | C"
+play = "-*3 G3 | C4*.5 G3*.5 E3*.5 G3*.5 F3*.5 A3*.5 G3*.5 F3*.5 | E3*.5 G3*.5 E3*.5 G3*.5 F3*.5 A3*.5 G3*.5 F3*.5 | E3*.5 C3*.5 E3*.5 C3*.5 F3*.5 D3*.5 F3*.5 D3*.5"
+[tune.parts.B]
+band = "C | C | C | G"
+play = "E3*.5 C3*.5 E3*.5 C3*.5 D3 G3 | C4*.5 G3*.5 E3*.5 G3*.5 F3*.5 A3*.5 G3*.5 F3*.5 | E3*.5 G3*.5 E3*.5 G3*.5 F3*.5 A3*.5 G3*.5 F3*.5 | E3*.5 F3*.5 G3*.5 A3*.5 B3*.5 C4*.5 D4*.5 B3*.5"
+[tune.parts.C]
+band = "C | C | C | C"
+play = "C4 C4 C4 G3 | C4*.5 G3*.5 E3*.5 G3*.5 F3*.5 A3*.5 G3*.5 F3*.5 | E3*.5 G3*.5 E3*.5 G3*.5 F3*.5 A3*.5 G3*.5 F3*.5 | E3*.5 C3*.5 E3*.5 C3*.5 F3*.5 D3*.5 F3*.5 D3*.5"
+[tune.parts.D]
+band = "C | G | C | G"
+play = "C4 C4 C4 B3*.5 C4*.5 | D4*.5 B3*.5 G3*.5 B3*.5 D4*.5 B3*.5 F4*.5 D4*.5 | E4*.5 C4*.5 G3*.5 C4*.5 E4*.5 C4*.5 F4*.5 E4*.5 | D4*.5 B3*.5 G3*.5 B3*.5 D4*.5 B3*.5 F4*.5 D4*.5"
+[tune.parts.E]
+band = "G | F | C | Dm"
+play = "D4*.5 C4*.5 B3*.5 A3*.5 G3 F3*.5 G3*.5 | A3*.5 F3*.5 C3*.5 F3*.5 A3*.5 F3*.5 C4*.5 A3*.5 | G3*.5 E3*.5 C3*.5 E3*.5 G3*.5 E3*.5 C4*.5 G3*.5 | A3*.5 D4*.5 C4*.5 B3*.5 A3*.5 F3*.5 E3*.5 D3*.5"
+[tune.parts.F]
+band = "C | G | C | G"
+play = "C3 C3 C3 B3*.5 C4*.5 | D4*.5 B3*.5 G3*.5 B3*.5 D4*.5 B3*.5 F4*.5 D4*.5 | E4*.5 C4*.5 G3*.5 C4*.5 E4*.5 C4*.5 F4*.5 E4*.5 | D4*.5 B3*.5 G3*.5 B3*.5 D4*.5 B3*.5 F4*.5 D4*.5"
+[tune.parts.G]
+band = "C"
+play = "C3 C3 C3 -"
+[tune.parts.Z]
+band = "C"
+play = "-*4"

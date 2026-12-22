@@ -1,0 +1,30 @@
+[[tune]]
+id = "my_nannie_o"
+title = "My Nannie, O"
+genre = "folk"
+level = 2
+bpm = 92
+beats = 4
+source = "Aird's Airs (1778-1801)"
+form = "A:soft B:soft C:groove D:groove E:groove F:full Z:end"
+[tune.parts.A]
+band = "C | C | F | C"
+play = "-*3.5 G3*.5 | C4*1.5 D4*.5 E4*1.5 C4*.5 | C4 A3 A3 B3*.5 C4*.5 | G3*1.5 A3*.5 G3 F3*.5 E3*.5"
+[tune.parts.B]
+band = "Dm | C | F | Dm"
+play = "F3 D3 D3 C4*.5 D4*.5 | E4*1.5 D4*.5 C4*.5 B3*.5 A3*.5 G3*.5 | A3 B3*.5 C4*.5 G3 F3*.5 E3*.5 | F3 A3 F4 D4"
+[tune.parts.C]
+band = "C | C | F | G"
+play = "E4 C4 C4*1.5 G3*.5 | C4*.5 B3*.5 C4*.5 D4*.5 C4*.5 B3*.5 A3*.5 G3*.5 | A3 F3 F3 A3 | D4*.5 C4*.5 D4*.5 E4*.5 D4*.5 C4*.5 B3*.5 A3*.5"
+[tune.parts.D]
+band = "G | C | F | Dm"
+play = "B3 G3 G3 C4*.5 D4*.5 | E4*1.5 D4*.5 C4*.5 B3*.5 A3*.5 G3*.5 | A3 B3*.5 C4*.5 G3 F3*.5 E3*.5 | F3 A3 F4 D4"
+[tune.parts.E]
+band = "C | Dm | G | C"
+play = "E4 C4 C4 C4 | A3 F3 F3 D4 | B3 G3 G3 D4*.5 E4*.5 | E4*1.5 D4*.5 C4*.5 B3*.5 A3*.5 G3*.5"
+[tune.parts.F]
+band = "F | Dm | C"
+play = "A3 B3*.5 C4*.5 G3 F3*.5 E3*.5 | F3 A3 F4 D4 | E4 C4 C4*1.5 -*.5"
+[tune.parts.Z]
+band = "C"
+play = "-*4"

@@ -1,0 +1,18 @@
+[[tune]]
+id = "bodrum_kati"
+title = "Bodrum Katı"
+by = "Gitar Öğretmeni"
+genre = "rock"
+level = 1
+bpm = 104
+beats = 4
+form = "A:soft B:soft A:groove B:groove A:full Z:end"
+[tune.parts.A]
+band = "Em | Em | D | Em"
+play = "6.0+5.2*2 6.0+5.2*2 | 6.0+5.2 6.0+5.2 6.0+5.2 6.0+5.2 | 4.0+3.2*2 4.0+3.2*2 | 6.0+5.2 6.0+5.2 6.0+5.2 6.0+5.2"
+[tune.parts.B]
+band = "G | D | A | Em"
+play = "6.3+5.5 6.3+5.5 6.3+5.5 6.3+5.5 | 4.0+3.2 4.0+3.2 4.0+3.2 4.0+3.2 | 5.0+4.2 5.0+4.2 5.0+4.2 5.0+4.2 | 6.0+5.2*4"
+[tune.parts.Z]
+band = "Em"
+play = "-*4"

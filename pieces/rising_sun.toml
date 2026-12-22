@@ -1,0 +1,26 @@
+[[tune]]
+id = "rising_sun"
+title = "House of the Rising Sun"
+genre = "folk"
+level = 2
+bpm = 92
+beats = 3
+form = "A:soft B:soft C:soft D:groove E:groove A:groove B:groove C:full D:full E:full Z:end"
+[tune.parts.A]
+band = "Em | Em | Em | Em"
+play = "-*2 B2 | E3*2 E3 | F#3 G3*2 | B3*2 A3"
+[tune.parts.B]
+band = "Em | Em | G | Em"
+play = "E3*3 | E4*2 E4 | D4 B3*2 | B3*3"
+[tune.parts.C]
+band = "Em | Em | G | Em"
+play = "_*2 E4 | E4*2 E4 | D4 B3*2 | B3*2 A3"
+[tune.parts.D]
+band = "Em | Em | B | Em"
+play = "E3*3 | E3*2 E3 | D#3 B2 D3 | E3*3"
+[tune.parts.E]
+band = "Em"
+play = "_*2 -"
+[tune.parts.Z]
+band = "Em"
+play = "-*3"

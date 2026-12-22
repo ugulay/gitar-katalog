@@ -1,0 +1,20 @@
+[[tune]]
+id = "polly_wolly"
+title = "Polly Wolly Doodle"
+genre = "children"
+level = 2
+bpm = 92
+beats = 4
+form = "A:soft B:soft C:groove A:groove B:groove C:full Z:end"
+[tune.parts.A]
+band = "C | C | C | C"
+play = "-*3 C4*.5 D4*.5 | E4 E4 C4 C4*.5 D4*.5 | E4 E4 C4 C4*.5 D4*.5 | E4 E4 D4 C4"
+[tune.parts.B]
+band = "G | G | G | G"
+play = "D4*3 B3*.5 C4*.5 | D4 D4 B3 B3*.5 C4*.5 | D4 D4 B3 D4 | G4 G4 F4 D4"
+[tune.parts.C]
+band = "C"
+play = "C4*3 -"
+[tune.parts.Z]
+band = "C"
+play = "-*4"

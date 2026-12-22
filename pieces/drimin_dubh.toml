@@ -1,0 +1,27 @@
+[[tune]]
+id = "drimin_dubh"
+title = "Drimin Dubh"
+genre = "folk"
+level = 2
+bpm = 92
+beats = 3
+source = "Aird's Airs (1778-1801)"
+form = "A:soft B:soft C:soft D:groove E:groove A:groove B:groove C:full D:full E:full Z:end"
+[tune.parts.A]
+band = "Am | Am | Am | Am"
+play = "-*2 A3*.5 B3*.5 | C4*2 B3 | A3 G#3 A3*.5 B3*.5 | C4*2 B3"
+[tune.parts.B]
+band = "Am | G | C | E"
+play = "A3*2 G3*.5 A3*.5 | B3*2 A3 | G3*.5 E3*.5 D3*.5 E3*.5 G3*.5 A3*.5 | B3*2 A3"
+[tune.parts.C]
+band = "G | Am | Am | Am"
+play = "G3*2 A3*.5 B3*.5 | C4*2 B3 | A3 G#3 A3*.5 B3*.5 | C4*2 D4"
+[tune.parts.D]
+band = "E | Am | Dm | Am"
+play = "E4*2 B3 | C4*.5 B3*.5 C4*.5 D4*.5 E4*.5 G#4*.5 | A4*2 F4 | F4*.5 E4*.5 D4*.5 C4*.5 B3*.5 E4*.5"
+[tune.parts.E]
+band = "Am"
+play = "A3*2 -"
+[tune.parts.Z]
+band = "Am"
+play = "-*3"

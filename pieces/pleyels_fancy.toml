@@ -1,0 +1,24 @@
+[[tune]]
+id = "pleyels_fancy"
+title = "Pleyel's Fancy"
+genre = "folk"
+level = 2
+bpm = 92
+beats = 4
+source = "Aird's Airs (1778-1801)"
+form = "A:soft B:soft A:soft B:groove C:groove D:groove A:groove B:groove A:groove B:full C:full D:full Z:end"
+[tune.parts.A]
+band = "G | G | D | G"
+play = "B3 C4*.5 B3*.5 A3 B3*.5 A3*.5 | G3*2 D3 G3 | A3 A3 A3 A3 | D4*2 B3 -"
+[tune.parts.B]
+band = "G | G | D | G"
+play = "B3 C4*.5 B3*.5 A3 B3*.5 A3*.5 | G3*2 D3 G3 | A3 A3 A3 A3*.5 B3*.5 | G3*4"
+[tune.parts.C]
+band = "D | G | C | G"
+play = "D4 D4 F#4*2 | D4 D4 G4*2 | C4 B3 C4 D4 | B3*2 G3 -"
+[tune.parts.D]
+band = "D | G | Am | G"
+play = "D4 D4 F#4*2 | D4 D4 G4*2 | C4 B3 C4 A3 | G3*4"
+[tune.parts.Z]
+band = "G"
+play = "-*4"

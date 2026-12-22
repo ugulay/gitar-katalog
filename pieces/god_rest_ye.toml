@@ -1,0 +1,26 @@
+[[tune]]
+id = "god_rest_ye"
+title = "God Rest Ye Merry, Gentlemen"
+genre = "holiday"
+level = 2
+bpm = 92
+beats = 4
+form = "A:soft B:soft C:groove D:groove E:full Z:end"
+[tune.parts.A]
+band = "Am | Am | Am | Am"
+play = "-*3 A3 | A3 E4 E4 D4 | C4 B3 A3 G3 | A3 B3 C4 D4"
+[tune.parts.B]
+band = "Am | Am | Am | Am"
+play = "E4*3 A3 | A3 E4 E4 D4 | C4 B3 A3 G3 | A3 B3 C4 D4"
+[tune.parts.C]
+band = "Am | Dm | C | Am"
+play = "E4*3 E4 | F4 D4 E4 F4 | G4 A4 E4 D4 | C4 A3 B3 C4"
+[tune.parts.D]
+band = "G | Am | Am | Am"
+play = "D4*2 C4 D4 | E4*2 F4 E4 | E4 D4 C4 B3 | A3*2 C4*.5 B3*.5 A3"
+[tune.parts.E]
+band = "G | Am | Am | Am"
+play = "D4*2 C4 D4 | E4 F4 G4 A4 | E4 D4 C4 B3 | A3*3 -"
+[tune.parts.Z]
+band = "Am"
+play = "-*4"

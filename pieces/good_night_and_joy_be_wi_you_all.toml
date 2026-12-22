@@ -1,0 +1,30 @@
+[[tune]]
+id = "good_night_and_joy_be_wi_you_all"
+title = "Good Night and Joy Be Wi' You All"
+genre = "folk"
+level = 3
+bpm = 84
+beats = 4
+source = "Aird's Airs (1778-1801)"
+form = "A:soft B:soft C:soft D:groove E:groove B:groove C:groove D:full F:full Z:end"
+[tune.parts.A]
+band = "Em | G | Em | G"
+play = "-*3 B3*.5 A3*.5 | G3 G3 D3*1.5 G3*.5 | E3 E3 E4*1.5 D4*.5 | B3*.5 D4*.5 E4*.5 D4*.5 B3*.5 D4*.5 E4*.5 D4*.5"
+[tune.parts.B]
+band = "Em | G | Em | G"
+play = "B3 G3 G3 B3*.5 A3*.5 | G3 G3 D3*1.5 G3*.5 | E3 E3 E4*1.5 D4*.5 | B3*.5 D4*.5 E4*.5 D4*.5 B3*.5 D4*.5 E4*.5 D4*.5"
+[tune.parts.C]
+band = "Em | Am | Em | Am"
+play = "B3 G3 G3 -*.5 B3*.5 | A3*.5 G3*.5 A3*.5 B3*.5 A3 G3*.5 E3*.5 | D3*.5 E3*.5 G3*.5 A3*.5 B3 A3*.5 G3*.5 | A3*1.5 B3*.5 C4*.5 B3*.5 C4*.5 D4*.5"
+[tune.parts.D]
+band = "Am | Am | G | G"
+play = "E4 A3 A3*1.5 B3*.5 | C4*.5 B3*.5 C4*.5 D4*.5 E4 D4*.5 C4*.5 | B3*.5 A3*.5 B3*.5 C4*.5 D4 C4*.5 B3*.5 | A3*.5 B3*.5 D4*.5 E4*.5 D4*.5 B3*.5 A3*.5 B3*.5"
+[tune.parts.E]
+band = "Em | G | Em | G"
+play = "G3 E3 E3 B3*.5 A3*.5 | G3 G3 D3*1.5 G3*.5 | E3 E3 E4*1.5 D4*.5 | B3*.5 D4*.5 E4*.5 D4*.5 B3*.5 D4*.5 E4*.5 D4*.5"
+[tune.parts.F]
+band = "Em"
+play = "G3 E3 E3 -"
+[tune.parts.Z]
+band = "Em"
+play = "-*4"

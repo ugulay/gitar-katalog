@@ -1,0 +1,23 @@
+[[tune]]
+id = "kumbaya"
+title = "Kumbaya"
+genre = "folk"
+level = 1
+bpm = 96
+beats = 4
+form = "A:soft B:groove C:groove D:groove Z:end"
+[tune.parts.A]
+band = "G | G | G | G"
+play = "-*2 G3 B3 | D4*2 D4 D4 | E4 E4 D4*2 | _*2 G3 B3"
+[tune.parts.B]
+band = "D | Am | D | D"
+play = "D4*2 D4 D4 | C4 B3 A3*2 | _*2 G3 B3 | D4*2 D4 D4"
+[tune.parts.C]
+band = "G | G | G | G"
+play = "E4 E4 D4*2 | _*2 C4 B3 | G3*2 A3 A3 | G3*4"
+[tune.parts.D]
+band = "G"
+play = "_*2 -*2"
+[tune.parts.Z]
+band = "G"
+play = "-*4"

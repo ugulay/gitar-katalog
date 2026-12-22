@@ -1,0 +1,22 @@
+# From the 6th string to the 1st; x is not played.
+[chords]
+Em = "0 2 2 0 0 0"
+
+[[tune]]
+id = "istasyon"
+title = "İstasyon"
+by = "Gitar Öğretmeni"
+genre = "pop"
+level = 2
+bpm = 92
+beats = 4
+form = "A:soft B:soft A:groove B:full A:full Z:end"
+[tune.parts.A]
+band = "Em | C | G | D"
+play = "6.0 3.0 2.0 1.0 | 5.3 3.0 2.1 1.0 | 6.3 3.0 2.0 1.3 | 4.0 3.2 2.3 1.2"
+[tune.parts.B]
+band = "Em | C | G | D"
+play = "G3 A3 B3 E4 | D4 C4 G3*2 | B3 D4 G4 D4 | F#4 E4 D4*2"
+[tune.parts.Z]
+band = "Em"
+play = "Em*4"

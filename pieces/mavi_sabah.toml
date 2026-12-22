@@ -1,0 +1,18 @@
+[[tune]]
+id = "mavi_sabah"
+title = "Mavi Sabah"
+by = "Gitar Öğretmeni"
+genre = "blues"
+level = 1
+bpm = 80
+beats = 4
+form = "A:soft B:soft A:groove B:groove A:groove Z:end"
+[tune.parts.A]
+band = "A7 | D7 | A7 | E7"
+play = "A2 C#3 E3 C#3 | D3 F#3 A3 F#3 | A2 C#3 E3 C#3 | E2 G#2 B2 G#2"
+[tune.parts.B]
+band = "A7 | D7 | E7 | A7"
+play = "A3*2 G3 E3 | D3*2 F#3*2 | E3 G3 E3 D3 | A2*4"
+[tune.parts.Z]
+band = "A7"
+play = "-*4"

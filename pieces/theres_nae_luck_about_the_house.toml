@@ -1,0 +1,33 @@
+[[tune]]
+id = "theres_nae_luck_about_the_house"
+title = "There's Nae Luck About the House"
+genre = "folk"
+level = 1
+bpm = 96
+beats = 4
+source = "Aird's Airs (1778-1801)"
+form = "A:soft B:soft C:groove D:groove E:groove F:groove G:groove Z:end"
+[tune.parts.A]
+band = "G | G | C | G"
+play = "-*3 E4 | G4 E4 D4 B3 | C4*1.5 C4*.5 C4 E4 | G4 E4 D4 B3"
+[tune.parts.B]
+band = "Am | G | C | G"
+play = "A3*2 - E4 | G4 E4 D4 B3 | C4 C4 C4 E4 | D4*1.5 C4*.5 B3 A3"
+[tune.parts.C]
+band = "C | G | C | G"
+play = "G3*3 E4 | G4 E4 D4 B3 | C4*1.5 C4*.5 C4 E4 | G4 E4 D4 B3"
+[tune.parts.D]
+band = "Am | G | C | G"
+play = "A3*3 E4 | G4 E4 D4 B3 | C4*1.5 D4*.5 E4 G4 | D4*1.5 C4*.5 B3 A3"
+[tune.parts.E]
+band = "G | G | Am | G"
+play = "G3*2 G3 A3 | B3*2 B3 G3 | C4*1.5 B3*.5 C4 A3 | B3*2 B3 G3"
+[tune.parts.F]
+band = "D | G | C | G"
+play = "A3*2 - D4 | B3*1.5 B3*.5 B3 G3 | C4*1.5 C4*.5 C4 E4 | D4 C4 B3 A3"
+[tune.parts.G]
+band = "G"
+play = "G3*3 -"
+[tune.parts.Z]
+band = "G"
+play = "-*4"

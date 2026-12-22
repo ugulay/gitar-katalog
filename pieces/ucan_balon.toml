@@ -1,0 +1,18 @@
+[[tune]]
+id = "ucan_balon"
+title = "Uçan Balon"
+by = "Gitar Öğretmeni"
+genre = "pop"
+level = 1
+bpm = 96
+beats = 4
+form = "A:soft B:soft A:groove B:groove A:full Z:end"
+[tune.parts.A]
+band = "C | F | G | C"
+play = "C4 E4 C4 G3 | A3 C4 F4*2 | D4 B3 G3 B3 | C4*4"
+[tune.parts.B]
+band = "Am | F | G | C"
+play = "C4 B3 A3*2 | A3 G3 F3*2 | G3 A3 B3 D4 | C4*4"
+[tune.parts.Z]
+band = "C"
+play = "-*4"

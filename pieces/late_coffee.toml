@@ -1,0 +1,25 @@
+# From the 6th string to the 1st; x is not played.
+[chords]
+G7 = "3 2 0 0 0 1"
+Am7 = "x 0 2 0 1 0"
+Dm7 = "x x 0 2 1 1"
+Cmaj7 = "x 3 2 0 0 0"
+
+[[tune]]
+id = "late_coffee"
+title = "Gece Kahvesi"
+genre = "jazz"
+by = "Gitar Öğretmeni"
+level = 2
+bpm = 88
+beats = 4
+form = "A:soft B:soft A:groove B:groove A:groove Z:end"
+[tune.parts.A]
+band = "Cmaj7 | Am7 | Dm7 | G7"
+play = "Cmaj7*2 Cmaj7*2 | Am7*2 Am7*2 | Dm7*2 Dm7*2 | G7*2 G7*2"
+[tune.parts.B]
+band = "Cmaj7 | Am7 | Dm7 | G7"
+play = "E4 D4 B3*2 | C4 B3 G3*2 | F4 E4 C4 A3 | B3 D4 F4*2"
+[tune.parts.Z]
+band = "Cmaj7"
+play = "Cmaj7*4"
