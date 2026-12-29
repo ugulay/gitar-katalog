@@ -18,7 +18,7 @@ from pathlib import Path
 HERE = Path(__file__).parent
 FORM = 1
 GENRES = (
-    "rock metal blues jazz funk pop country folk classical children holiday".split()
+    "rock metal blues jazz funk pop country folk classical holiday".split()
 )
 DRIVES = {"soft", "groove", "full", "end"}
 OPEN = {6: 40, 5: 45, 4: 50, 3: 55, 2: 59, 1: 64}
