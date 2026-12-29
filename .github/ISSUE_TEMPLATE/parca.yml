@@ -23,7 +23,7 @@ body:
     id: genre
     attributes:
       label: Tür / Genre
-      options: [rock, metal, blues, jazz, funk, pop, country, folk, classical, children, holiday]
+      options: [rock, metal, blues, jazz, funk, pop, country, folk, classical, holiday]
     validations:
       required: true
   - type: dropdown
